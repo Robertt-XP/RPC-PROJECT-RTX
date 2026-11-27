@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="help_title">Trợ giúp</string>
+    <string name="help_close">Đóng</string>
+    <string name="help_open_portal">Mở Developer Portal</string>
+    <string name="help_drawer_item">Cách sử dụng (hướng dẫn)</string>
+    <string name="help_screens_note">Ảnh chụp màn hình lấy từ phiên bản tiếng Bồ Đào Nha của ứng dụng.</string>
+    <string name="add_another_rpc">+ Thêm mục khác</string>
+    <string name="remove_rpc">Xóa</string>
+    <string name="help_setup_perm_title">Cấp quyền</string>
+    <string name="help_setup_perm_body">Chạm vào từng thẻ trong mục Bắt buộc (Quyền Theo dõi truy cập ứng dụng, Quyền Đọc thông báo và Thông báo) rồi cấp quyền ở màn hình mở ra. Nút Khởi tạo Ứng dụng sẽ mở khóa sau hai quyền đầu. Quyền thông báo cũng hiển thị thông báo của ứng dụng khi RPC đang bật và giúp ứng dụng chạy ổn định.</string>
+    <string name="help_setup_login_title">Đăng nhập bằng Discord</string>
+    <string name="help_setup_login_body">Trong mục Tùy chọn, chạm vào Tài khoản (Đăng nhập bằng Discord) và đăng nhập bằng tài khoản của bạn. Không đăng nhập thì RPC không hoạt động. Nếu sau này xuất hiện lỗi 4004, phiên đăng nhập đã hết hạn: hãy đăng xuất rồi đăng nhập lại.</string>
+    <string name="help_setup_start_title">Bắt đầu</string>
+    <string name="help_setup_start_body">Khi đã cấp quyền và đăng nhập, chạm vào Khởi tạo Ứng dụng. Sau đó, ở màn hình chính, mở thẻ RPC Tùy Chỉnh. Tại đó, chạm vào dấu ? ở phía trên để xem cách tạo ID ứng dụng và thiết lập hoạt động của bạn.</string>
+    <string name="help_dev_open_title">Mở Developer Portal</string>
+    <string name="help_dev_open_body">Để RPC có ID riêng, hãy tạo một ứng dụng trên trang dành cho nhà phát triển của Discord. Chạm vào nút bên dưới (hoặc mở discord.com/developers/applications trong trình duyệt), đăng nhập và chạm vào New Application. Nếu trang bị chật, hãy bật Trang web cho máy tính trong menu trình duyệt.</string>
+    <string name="help_dev_name_title">Đặt tên cho ứng dụng</string>
+    <string name="help_dev_name_body">Nhập tên bạn muốn hiển thị trong hoạt động. Tránh dùng từ Discord trong tên vì Discord có thể từ chối. Giữ Team là Personal, kiểm tra ô điều khoản đã được chọn rồi chạm vào Create.</string>
+    <string name="help_dev_id_title">Sao chép ID ứng dụng</string>
+    <string name="help_dev_id_body">Trên trang General Information, tìm Application ID (số gồm 18 đến 19 chữ số) và chạm vào Copy. Bạn không cần bot hay token, chỉ cần ID này.</string>
+    <string name="help_fields_title">Điền Custom RPC 1</string>
+    <string name="help_fields_body">Quay lại ứng dụng và trong khối Custom RPC 1, dán ID vào trường ID Ứng dụng. Sau đó điền:\n\n• Tên hoạt động: hiển thị trên hồ sơ của bạn (luôn điền).\n• Chi tiết và Trạng thái: dòng chữ thứ nhất và thứ hai.\n• Kích thước nhóm: hiện tại và tối đa (hiện tại không được vượt quá tối đa).\n• Giờ bắt đầu hoặc kết thúc: bộ đếm thời gian hoặc đếm ngược.\n• Nút: văn bản tối đa 31 ký tự và liên kết. Người khác thấy các nút, bạn thường không thấy.\n• Loại hoạt động: Đang chơi, Đang phát trực tiếp, Đang nghe, Đang xem hoặc Đang thi đấu. Với Đang phát trực tiếp, hãy dùng liên kết Twitch hoặc YouTube.\n• Trạng thái: trực tuyến, vắng mặt hoặc không làm phiền.</string>
+    <string name="help_images_title">Thêm hình ảnh</string>
+    <string name="help_images_body">Trong các trường Ảnh lớn và Ảnh nhỏ, dán liên kết trực tiếp của một hình ảnh, hoặc chạm vào biểu tượng hình ảnh, chọn Tải ảnh lên, chọn một tệp PNG trong thư viện và xác nhận. Ứng dụng sẽ tải lên và tự điền liên kết cho bạn. Nếu hình ảnh không hiển thị, hãy bật Lưu trữ hình ảnh trên Imgur trong cài đặt của ứng dụng.</string>
+    <string name="help_toggle_title">Bật RPC</string>
+    <string name="help_toggle_body">Ở đầu màn hình, bật Bật trạng thái tùy chỉnh. Một thông báo của ứng dụng xuất hiện và sau vài giây hoạt động sẽ hiển thị trên hồ sơ Discord của bạn. Nếu bạn thay đổi trường nào khi RPC đang bật, hãy tắt rồi bật lại.</string>
+    <string name="help_multi_title">Dùng nhiều RPC cùng lúc</string>
+    <string name="help_multi_body">Cuộn xuống cuối và chạm vào + Thêm mục khác. Bạn có thể có tối đa 5. Mỗi mục cần một ID Ứng dụng khác nhau (tạo một ứng dụng cho mỗi RPC trong Developer Portal), nếu không Discord sẽ gộp chúng thành một hoạt động. Để xóa một mục, chạm vào Xóa.</string>
+    <string name="help_background_title">Giữ ứng dụng chạy nền</string>
+    <string name="help_background_body">Trong Cài đặt Android, vào Ứng dụng, RTXTRY, Pin, chọn Không hạn chế. Đừng vuốt đóng ứng dụng khỏi danh sách gần đây, và trên các điện thoại như Xiaomi, Samsung và Huawei, hãy khóa ứng dụng trong danh sách gần đây. Nếu mất mạng lâu, hãy tắt rồi bật lại RPC.</string>
+    <string name="help_problems_title">Sự cố thường gặp</string>
+    <string name="help_problems_body">• Lỗi 4004: phiên đăng nhập đã hết hạn. Đăng xuất rồi đăng nhập lại (nếu không được, hãy xóa dữ liệu ứng dụng).\n• Không hiện trên hồ sơ: trong Discord, kiểm tra xem chia sẻ hoạt động đã bật chưa và đừng dùng trạng thái Ẩn.\n• Chỉ một trong các RPC hiển thị: các ID trùng nhau, hãy dùng ID khác nhau cho từng cái.\n• Bạn không thấy các nút: điều đó bình thường, chỉ người khác mới thấy.</string>
+    <string name="help_warning_title">Cảnh báo quan trọng</string>
+    <string name="help_warning_body">Ứng dụng đăng nhập vào tài khoản của bạn và hoạt động như một ứng dụng khách Discord, điều mà điều khoản dịch vụ của Discord không cho phép. Tài khoản của bạn có nguy cơ bị hạn chế hoặc bị khóa. Hãy dùng với rủi ro của riêng bạn, tốt nhất là với tài khoản phụ, và không bao giờ gửi token hoặc ảnh chụp màn hình đăng nhập cho bất kỳ ai.</string>
+</resources>

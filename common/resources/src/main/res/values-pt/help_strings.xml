@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="help_title">Ajuda</string>
+    <string name="help_close">Fechar</string>
+    <string name="help_open_portal">Abrir Developer Portal</string>
+    <string name="help_drawer_item">Como usar (tutorial)</string>
+    <string name="help_screens_note"></string>
+    <string name="add_another_rpc">+ Adicionar outro</string>
+    <string name="remove_rpc">Remover</string>
+    <string name="help_setup_perm_title">Conceder as permissões</string>
+    <string name="help_setup_perm_body">Toque em cada cartão da seção Obrigatório (Acesso aos dados de uso, Acesso às notificações e Postar notificação) e conceda a permissão na tela que abrir. O botão Iniciar app agora libera depois das duas primeiras. A permissão de notificação também mostra o aviso do app enquanto o RPC está ligado e ajuda a mantê-lo ativo.</string>
+    <string name="help_setup_login_title">Entrar com o Discord</string>
+    <string name="help_setup_login_body">Na seção Opcional, toque em Conta (Entre com o Discord) e faça login com a sua conta. Sem o login o RPC não funciona. Se aparecer o erro 4004 mais tarde, o login expirou: saia e entre de novo.</string>
+    <string name="help_setup_start_title">Começar a usar</string>
+    <string name="help_setup_start_body">Com as permissões concedidas e o login feito, toque em Iniciar app agora. Depois, na tela inicial, abra o cartão RPC Custom. Lá, toque no ? do topo para ver como criar o ID do aplicativo e configurar a sua atividade.</string>
+    <string name="help_dev_open_title">Abrir o Developer Portal</string>
+    <string name="help_dev_open_body">Para o RPC ter um ID próprio, crie um aplicativo no site de desenvolvedores do Discord. Toque no botão abaixo (ou abra discord.com/developers/applications no navegador), entre com a sua conta e toque em Novo aplicativo. Se a página ficar apertada, ative Site para computador no menu do navegador.</string>
+    <string name="help_dev_name_title">Dar um nome ao aplicativo</string>
+    <string name="help_dev_name_body">Digite o nome que você quer mostrar na atividade. Evite usar a palavra Discord no nome, porque o Discord pode recusar. Deixe a Equipe como Pessoal, confirme que a caixa dos termos está marcada e toque em Criar.</string>
+    <string name="help_dev_id_title">Copiar o ID do aplicativo</string>
+    <string name="help_dev_id_body">Na página Informações gerais, procure o ID do aplicativo (um número de 18 a 19 dígitos) e toque em Copiar. Você não precisa criar bot nem mexer em tokens, só desse ID.</string>
+    <string name="help_fields_title">Preencher o Custom RPC 1</string>
+    <string name="help_fields_body">Volte para o app e, no bloco Custom RPC 1, cole o ID no campo ID da aplicação. Depois preencha:\n\n• Nome da atividade: aparece no perfil (preencha sempre).\n• Detalhes e Estado: a primeira e a segunda linha de texto.\n• Tamanho da festa: atual e máximo (o atual não pode passar do máximo).\n• Hora do início ou do fim: contador de tempo ou contagem regressiva.\n• Botões: texto de até 31 caracteres e o link. Os outros usuários veem os botões, você em geral não.\n• Tipo de atividade: Jogando, Transmitindo, Ouvindo, Assistindo ou Competindo. Em Transmitindo, use um link da Twitch ou do YouTube.\n• Status: online, ausente ou não perturbe.</string>
+    <string name="help_images_title">Colocar imagens</string>
+    <string name="help_images_body">Nos campos Imagem grande e Imagem pequena você pode colar o link direto de uma imagem, ou tocar no ícone de imagem, escolher Enviar imagem, selecionar um PNG na galeria e confirmar. O app envia e preenche o link sozinho. Se a imagem não aparecer, ligue Imgur como proxy de imagem nas Configurações do app.</string>
+    <string name="help_toggle_title">Ligar o RPC</string>
+    <string name="help_toggle_body">No topo da tela, ative Ativar RPC custom. Uma notificação do app aparece e, em alguns segundos, a atividade surge no seu perfil do Discord. Se mudar algum campo com o RPC ligado, desligue e ligue de novo.</string>
+    <string name="help_multi_title">Usar vários RPCs ao mesmo tempo</string>
+    <string name="help_multi_body">Role até o fim da tela e toque em + Adicionar outro. Dá para ter até 5. Cada um precisa de um ID da aplicação diferente (crie um aplicativo no Developer Portal para cada), senão o Discord junta tudo em uma atividade só. Para tirar um, toque em Remover.</string>
+    <string name="help_background_title">Deixar rodando em segundo plano</string>
+    <string name="help_background_body">Em Configurações do Android, Apps, RTXTRY, Bateria, escolha Sem restrições. Não feche o app deslizando nos recentes e, em celulares como Xiaomi, Samsung e Huawei, trave o app nos recentes. Se a internet cair por muito tempo, desligue e ligue o RPC de novo.</string>
+    <string name="help_problems_title">Problemas comuns</string>
+    <string name="help_problems_body">• Erro 4004: o login expirou. Saia da conta e entre de novo (se não resolver, limpe os dados do app).\n• Não aparece no perfil: no Discord, confira se o compartilhamento de atividade está ligado e não use o status Invisível.\n• Só um dos RPCs aparece: os IDs estão iguais, use um diferente em cada.\n• Os botões não aparecem para você: é normal, só os outros veem.</string>
+    <string name="help_warning_title">Aviso importante</string>
+    <string name="help_warning_body">O app entra na sua conta e age como um cliente do Discord, o que os termos de uso do Discord não permitem. Existe risco de limitação ou bloqueio da conta. Use por sua conta e risco, de preferência com uma conta secundária, e nunca envie seu token nem prints do login para ninguém.</string>
+</resources>

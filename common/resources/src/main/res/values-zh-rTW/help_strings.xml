@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="help_title">說明</string>
+    <string name="help_close">關閉</string>
+    <string name="help_open_portal">開啟 Developer Portal</string>
+    <string name="help_drawer_item">使用方式（教學）</string>
+    <string name="help_screens_note">截圖來自應用程式的葡萄牙文版本。</string>
+    <string name="add_another_rpc">+ 再新增一個</string>
+    <string name="remove_rpc">移除</string>
+    <string name="help_setup_perm_title">授予權限</string>
+    <string name="help_setup_perm_body">點選 必須授予的權限 區段中的每張卡片（需要使用情況存取權限、通知存取權限 和 發送通知），並在開啟的畫面中授予權限。前兩項權限授予後，立即啟動應用程式 按鈕才會解鎖。通知權限也會在 RPC 開啟時顯示應用程式通知，有助於讓它持續執行。</string>
+    <string name="help_setup_login_title">使用 Discord 登入</string>
+    <string name="help_setup_login_body">在 可選授予的權限 區段點選 帳戶（使用Discord登入），並用你的帳號登入。不登入的話 RPC 無法運作。如果之後出現錯誤 4004，代表登入已過期：請登出後重新登入。</string>
+    <string name="help_setup_start_title">開始使用</string>
+    <string name="help_setup_start_body">授予權限並登入後，點選 立即啟動應用程式。接著在主畫面開啟 自定 RPC 卡片，點選頂部的 ?，即可查看如何建立應用程式 ID 並設定你的活動。</string>
+    <string name="help_dev_open_title">開啟 Developer Portal</string>
+    <string name="help_dev_open_body">要讓 RPC 擁有自己的 ID，請在 Discord 開發者網站上建立一個應用程式。點選下方按鈕（或在瀏覽器中開啟 discord.com/developers/applications），登入後點選 New Application。如果頁面顯示得很擁擠，請在瀏覽器選單中開啟「電腦版網站」。</string>
+    <string name="help_dev_name_title">為應用程式命名</string>
+    <string name="help_dev_name_body">輸入你想在活動中顯示的名稱。名稱中請避免使用 Discord 這個詞，因為 Discord 可能會拒絕。保持 Team 為 Personal，確認已勾選條款核取方塊，然後點選 Create。</string>
+    <string name="help_dev_id_title">複製應用程式 ID</string>
+    <string name="help_dev_id_body">在 General Information 頁面找到 Application ID（18 到 19 位數字），點選 Copy。你不需要機器人或權杖，只需要這個 ID。</string>
+    <string name="help_fields_title">填寫 Custom RPC 1</string>
+    <string name="help_fields_body">回到應用程式，在 Custom RPC 1 區塊的 Application ID 欄位貼上 ID。然後填寫：\n\n• 活動名稱：顯示在你的個人檔案上（務必填寫）。\n• 詳細資料和狀態：文字的第一行和第二行。\n• 隊伍人數：目前和最大（目前人數不能超過最大）。\n• 開始或結束時間：已用時間計時器或倒數計時。\n• 按鈕：最多 31 個字元的文字和連結。其他使用者看得到按鈕，你自己通常看不到。\n• 活動類型：正在玩、正在直播、正在聽、正在看或正在競賽。選擇正在直播時，請使用 Twitch 或 YouTube 連結。\n• 狀態：線上、閒置或請勿打擾。</string>
+    <string name="help_images_title">新增圖片</string>
+    <string name="help_images_body">在「大圖」和「小圖」欄位貼上圖片的直接連結，或點選圖片圖示，選擇「上傳圖片」，從相簿選一張 PNG 並確認。應用程式會上傳並自動填入連結。如果圖片沒有顯示，請在應用程式設定中開啟 Imgur 作為圖像代理。</string>
+    <string name="help_toggle_title">開啟 RPC</string>
+    <string name="help_toggle_body">在畫面頂部開啟 啟用自訂RPC。應用程式通知會出現，幾秒後活動就會顯示在你的 Discord 個人檔案上。如果在 RPC 開啟時修改了某個欄位，請先關閉再重新開啟。</string>
+    <string name="help_multi_title">同時使用多個 RPC</string>
+    <string name="help_multi_body">捲動到底部，點選 + 再新增一個。最多可以有 5 個。每個都需要不同的 Application ID（在 Developer Portal 中為每個 RPC 各建立一個應用程式），否則 Discord 會把它們合併成一個活動。要移除其中一個，點選「移除」。</string>
+    <string name="help_background_title">讓它在背景持續執行</string>
+    <string name="help_background_body">在 Android 設定中依序進入 應用程式、RTXTRY、電池，選擇「不受限制」。不要在最近使用的應用程式中滑掉關閉；在小米、三星、華為等手機上，請在最近使用的應用程式中鎖定該應用程式。如果網路長時間中斷，請關閉後重新開啟 RPC。</string>
+    <string name="help_problems_title">常見問題</string>
+    <string name="help_problems_body">• 錯誤 4004：登入已過期。登出後重新登入（如果無效，請清除應用程式資料）。\n• 個人檔案上沒有顯示：在 Discord 中檢查活動分享是否已開啟，並且不要使用「隱形」狀態。\n• 只顯示其中一個 RPC：ID 相同，請為每個使用不同的 ID。\n• 你自己看不到按鈕：這是正常的，只有其他人看得到。</string>
+    <string name="help_warning_title">重要提醒</string>
+    <string name="help_warning_body">此應用程式會登入你的帳號，並表現得像 Discord 用戶端，而 Discord 的服務條款不允許這樣做。你的帳號有被限制或封鎖的風險。請自行承擔風險使用，最好使用備用帳號，並且絕不要把你的權杖或登入截圖傳給任何人。</string>
+</resources>

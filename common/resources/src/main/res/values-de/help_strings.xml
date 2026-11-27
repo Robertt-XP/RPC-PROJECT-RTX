@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="help_title">Hilfe</string>
+    <string name="help_close">Schließen</string>
+    <string name="help_open_portal">Developer Portal öffnen</string>
+    <string name="help_drawer_item">Anleitung (Tutorial)</string>
+    <string name="help_screens_note">Die Screenshots stammen aus der portugiesischen Version der App.</string>
+    <string name="add_another_rpc">+ Weiteres hinzufügen</string>
+    <string name="remove_rpc">Entfernen</string>
+    <string name="help_setup_perm_title">Berechtigungen erteilen</string>
+    <string name="help_setup_perm_body">Tippe in der Rubrik Obligatorisch auf jede Karte (Nutzungszugriff erforderlich, Benachrichtigungs-Zugriffsberechtigung und Benachrichtigungs-Berechtigung) und erteile die Berechtigung auf dem Bildschirm, der sich öffnet. Die Schaltfläche App jetzt starten wird nach den ersten beiden freigeschaltet. Die Benachrichtigungsberechtigung zeigt außerdem den Hinweis der App an, solange das RPC läuft, und hilft, es am Laufen zu halten.</string>
+    <string name="help_setup_login_title">Mit Discord anmelden</string>
+    <string name="help_setup_login_body">Tippe in der Rubrik Optional auf Konto (Mit Discord anmelden) und melde dich mit deinem Konto an. Ohne Anmeldung funktioniert das RPC nicht. Falls später der Fehler 4004 erscheint, ist deine Anmeldung abgelaufen: Melde dich ab und wieder an.</string>
+    <string name="help_setup_start_title">Loslegen</string>
+    <string name="help_setup_start_body">Wenn die Berechtigungen erteilt sind und du angemeldet bist, tippe auf App jetzt starten. Öffne dann auf dem Startbildschirm die Karte Benutzerdefinierter RPC. Tippe dort oben auf das ?, um zu sehen, wie du die Anwendungs-ID erstellst und deine Aktivität einrichtest.</string>
+    <string name="help_dev_open_title">Developer Portal öffnen</string>
+    <string name="help_dev_open_body">Damit das RPC eine eigene ID hat, erstelle eine Anwendung auf der Entwicklerseite von Discord. Tippe auf die Schaltfläche unten (oder öffne discord.com/developers/applications im Browser), melde dich an und tippe auf New Application. Wenn die Seite zu eng aussieht, aktiviere im Browsermenü die Desktop-Ansicht.</string>
+    <string name="help_dev_name_title">Die Anwendung benennen</string>
+    <string name="help_dev_name_body">Gib den Namen ein, der in der Aktivität angezeigt werden soll. Vermeide das Wort Discord im Namen, da Discord es ablehnen kann. Lass Team auf Personal, prüfe, dass das Häkchen bei den Bedingungen gesetzt ist, und tippe auf Create.</string>
+    <string name="help_dev_id_title">Die Anwendungs-ID kopieren</string>
+    <string name="help_dev_id_body">Suche auf der Seite General Information die Application ID (eine Zahl mit 18 bis 19 Ziffern) und tippe auf Copy. Du brauchst keinen Bot und keine Tokens, nur diese ID.</string>
+    <string name="help_fields_title">Custom RPC 1 ausfüllen</string>
+    <string name="help_fields_body">Gehe zurück in die App und füge im Block Custom RPC 1 die ID in das Feld Anwendungs-ID ein. Fülle dann aus:\n\n• Name der Aktivität: wird in deinem Profil angezeigt (immer ausfüllen).\n• Details und Status: die erste und zweite Textzeile.\n• Gruppengröße: aktuell und maximal (aktuell darf das Maximum nicht überschreiten).\n• Start- oder Endzeit: Zeitzähler oder Countdown.\n• Schaltflächen: Text mit bis zu 31 Zeichen plus Link. Andere Nutzer sehen die Schaltflächen, du in der Regel nicht.\n• Aktivitätstyp: Spielt, Streamt, Hört, Schaut oder Tritt an. Verwende bei Streamt einen Twitch- oder YouTube-Link.\n• Status: online, abwesend oder bitte nicht stören.</string>
+    <string name="help_images_title">Bilder hinzufügen</string>
+    <string name="help_images_body">Füge in den Feldern Großes Bild und Kleines Bild den direkten Link zu einem Bild ein, oder tippe auf das Bildsymbol, wähle Bild hochladen, wähle eine PNG-Datei aus der Galerie und bestätige. Die App lädt sie hoch und trägt den Link für dich ein. Wird das Bild nicht angezeigt, aktiviere Imgur als Bild-Proxy in den App-Einstellungen.</string>
+    <string name="help_toggle_title">Das RPC einschalten</string>
+    <string name="help_toggle_body">Aktiviere oben auf dem Bildschirm Benutzerdefiniertes Rpc aktivieren. Eine Benachrichtigung der App erscheint und nach wenigen Sekunden wird die Aktivität in deinem Discord-Profil angezeigt. Wenn du bei eingeschaltetem RPC ein Feld änderst, schalte es aus und wieder ein.</string>
+    <string name="help_multi_title">Mehrere RPCs gleichzeitig nutzen</string>
+    <string name="help_multi_body">Scrolle ganz nach unten und tippe auf + Weiteres hinzufügen. Du kannst bis zu 5 haben. Jedes braucht eine andere Anwendungs-ID (erstelle im Developer Portal pro RPC eine Anwendung), sonst fasst Discord sie zu einer einzigen Aktivität zusammen. Zum Entfernen tippe auf Entfernen.</string>
+    <string name="help_background_title">Im Hintergrund laufen lassen</string>
+    <string name="help_background_body">Wähle in den Android-Einstellungen unter Apps, RTXTRY, Akku die Option Unbeschränkt. Wische die App nicht aus den zuletzt verwendeten Apps weg, und sperre sie auf Geräten wie Xiaomi, Samsung und Huawei in der Übersicht. Wenn das Internet lange ausfällt, schalte das RPC aus und wieder ein.</string>
+    <string name="help_problems_title">Häufige Probleme</string>
+    <string name="help_problems_body">• Fehler 4004: Deine Anmeldung ist abgelaufen. Melde dich ab und wieder an (hilft das nicht, lösche die App-Daten).\n• Erscheint nicht im Profil: Prüfe in Discord, ob das Teilen von Aktivitäten aktiviert ist, und nutze nicht den Status Unsichtbar.\n• Nur eines der RPCs wird angezeigt: Die IDs sind gleich, verwende bei jedem eine andere.\n• Die Schaltflächen siehst du nicht: Das ist normal, nur andere sehen sie.</string>
+    <string name="help_warning_title">Wichtiger Hinweis</string>
+    <string name="help_warning_body">Die App meldet sich bei deinem Konto an und verhält sich wie ein Discord-Client, was die Nutzungsbedingungen von Discord nicht erlauben. Es besteht das Risiko, dass dein Konto eingeschränkt oder gesperrt wird. Nutzung auf eigenes Risiko, am besten mit einem Zweitkonto, und sende deinen Token oder Screenshots der Anmeldung niemals an andere.</string>
+</resources>

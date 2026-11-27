@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_rpc_number" translatable="false">Custom RPC %1$d</string>
+    <string name="help_title">Help</string>
+    <string name="help_close">Close</string>
+    <string name="help_open_portal">Open Developer Portal</string>
+    <string name="help_drawer_item">How to use (tutorial)</string>
+    <string name="help_screens_note">The screenshots are from the Portuguese version of the app.</string>
+    <string name="add_another_rpc">+ Add another</string>
+    <string name="remove_rpc">Remove</string>
+    <string name="help_setup_perm_title">Grant the permissions</string>
+    <string name="help_setup_perm_body">Tap each card in the Mandatory section (Usage Access Required, Notification Access Permission and Post Notification) and grant the permission on the screen that opens. The Start App Now button unlocks after the first two. The notification permission also shows the app\'s notice while the RPC is on and helps keep it running.</string>
+    <string name="help_setup_login_title">Sign in with Discord</string>
+    <string name="help_setup_login_body">In the Optional section, tap Account (Login With Discord) and log in with your account. Without login the RPC does not work. If error 4004 appears later, your login expired: log out and sign in again.</string>
+    <string name="help_setup_start_title">Get started</string>
+    <string name="help_setup_start_body">With the permissions granted and logged in, tap Start App Now. Then, on the home screen, open the Custom RPC card. There, tap the ? at the top to see how to create the application ID and set up your activity.</string>
+    <string name="help_dev_open_title">Open the Developer Portal</string>
+    <string name="help_dev_open_body">To give the RPC its own ID, create an application on Discord\'s developer site. Tap the button below (or open discord.com/developers/applications in your browser), log in and tap New Application. If the page looks cramped, turn on Desktop site in the browser menu.</string>
+    <string name="help_dev_name_title">Name the application</string>
+    <string name="help_dev_name_body">Type the name you want to show in the activity. Avoid the word Discord in the name, because Discord may refuse it. Leave Team as Personal, make sure the terms box is checked and tap Create.</string>
+    <string name="help_dev_id_title">Copy the application ID</string>
+    <string name="help_dev_id_body">On the General Information page, find the Application ID (a number with 18 to 19 digits) and tap Copy. You don\'t need a bot or tokens, only this ID.</string>
+    <string name="help_fields_title">Fill in Custom RPC 1</string>
+    <string name="help_fields_body">Back in the app, in the Custom RPC 1 block, paste the ID into the Application ID field. Then fill in:\n\n• Activity Name: shown on your profile (always fill it).\n• Details and State: the first and second lines of text.\n• Party size: current and maximum (current can\'t exceed maximum).\n• Start or end time: elapsed timer or countdown.\n• Buttons: text up to 31 characters plus the link. Other users see the buttons; you usually don\'t.\n• Activity type: Playing, Streaming, Listening, Watching or Competing. For Streaming, use a Twitch or YouTube link.\n• Status: online, idle or do not disturb.</string>
+    <string name="help_images_title">Add images</string>
+    <string name="help_images_body">In the Large image and Small image fields, paste a direct link to an image, or tap the image icon, choose Upload image, pick a PNG from your gallery and confirm. The app uploads it and fills in the link for you. If the image doesn\'t show, turn on Imgur as Image Proxy in the app settings.</string>
+    <string name="help_toggle_title">Turn the RPC on</string>
+    <string name="help_toggle_body">At the top of the screen, switch on Enable Custom RPC. An app notification appears and, within seconds, the activity shows on your Discord profile. If you change a field while it is on, turn it off and on again.</string>
+    <string name="help_multi_title">Use several RPCs at once</string>
+    <string name="help_multi_body">Scroll to the bottom and tap + Add another. You can have up to 5. Each one needs a different Application ID (create one application per RPC in the Developer Portal), otherwise Discord merges them into a single activity. To remove one, tap Remove.</string>
+    <string name="help_background_title">Keep it running in the background</string>
+    <string name="help_background_body">In Android Settings, Apps, RTXTRY, Battery, choose Unrestricted. Don\'t swipe the app away from recent apps, and on phones like Xiaomi, Samsung and Huawei, lock the app in recents. If the internet drops for a long time, turn the RPC off and on again.</string>
+    <string name="help_problems_title">Common problems</string>
+    <string name="help_problems_body">• Error 4004: your login expired. Log out and sign in again (if that doesn\'t work, clear the app\'s data).\n• Doesn\'t show on your profile: in Discord, check that activity sharing is on and don\'t use the Invisible status.\n• Only one of the RPCs shows: the IDs are the same, use a different one in each.\n• Buttons don\'t show for you: that\'s normal, only others see them.</string>
+    <string name="help_warning_title">Important warning</string>
+    <string name="help_warning_body">The app signs in to your account and acts like a Discord client, which Discord\'s terms of service do not allow. There is a risk of your account being limited or banned. Use it at your own risk, preferably with a secondary account, and never send your token or login screenshots to anyone.</string>
+</resources>

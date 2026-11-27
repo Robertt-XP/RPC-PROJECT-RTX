@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="help_title">Tulong</string>
+    <string name="help_close">Isara</string>
+    <string name="help_open_portal">Buksan ang Developer Portal</string>
+    <string name="help_drawer_item">Paano gamitin (tutorial)</string>
+    <string name="help_screens_note">Ang mga screenshot ay mula sa bersyong Portuguese ng app.</string>
+    <string name="add_another_rpc">+ Magdagdag pa</string>
+    <string name="remove_rpc">Alisin</string>
+    <string name="help_setup_perm_title">Ibigay ang mga pahintulot</string>
+    <string name="help_setup_perm_body">I-tap ang bawat card sa seksyong Mandatory (Kinakailangan ang Access sa Paggamit, Notification Access Permission, at Post Notification) at ibigay ang pahintulot sa screen na magbubukas. Mag-a-unlock ang button na Start App Now pagkatapos ng unang dalawa. Ipinapakita rin ng pahintulot sa notification ang abiso ng app habang naka-on ang RPC at tumutulong itong panatilihing tumatakbo.</string>
+    <string name="help_setup_login_title">Mag-sign in gamit ang Discord</string>
+    <string name="help_setup_login_body">Sa seksyong Optional, i-tap ang Account (Mag-login gamit ang Discord) at mag-log in gamit ang iyong account. Kung walang login, hindi gagana ang RPC. Kung lumabas ang error 4004 sa kalaunan, nag-expire na ang iyong login: mag-log out at mag-sign in ulit.</string>
+    <string name="help_setup_start_title">Simulan</string>
+    <string name="help_setup_start_body">Kapag naibigay na ang mga pahintulot at naka-log in ka na, i-tap ang Start App Now. Pagkatapos, sa home screen, buksan ang card na Custom RPC. Doon, i-tap ang ? sa itaas para makita kung paano gumawa ng application ID at i-set up ang iyong aktibidad.</string>
+    <string name="help_dev_open_title">Buksan ang Developer Portal</string>
+    <string name="help_dev_open_body">Para magkaroon ng sariling ID ang RPC, gumawa ng application sa developer site ng Discord. I-tap ang button sa ibaba (o buksan ang discord.com/developers/applications sa browser), mag-log in, at i-tap ang New Application. Kung masikip ang itsura ng page, i-on ang Desktop site sa menu ng browser.</string>
+    <string name="help_dev_name_title">Pangalanan ang application</string>
+    <string name="help_dev_name_body">I-type ang pangalang gusto mong ipakita sa aktibidad. Iwasan ang salitang Discord sa pangalan dahil maaari itong tanggihan ng Discord. Iwanang Personal ang Team, tiyaking naka-check ang kahon ng mga tuntunin, at i-tap ang Create.</string>
+    <string name="help_dev_id_title">Kopyahin ang application ID</string>
+    <string name="help_dev_id_body">Sa page na General Information, hanapin ang Application ID (numerong may 18 hanggang 19 na digit) at i-tap ang Copy. Hindi mo kailangan ng bot o token, ang ID na ito lang.</string>
+    <string name="help_fields_title">Punan ang Custom RPC 1</string>
+    <string name="help_fields_body">Bumalik sa app at, sa bloke ng Custom RPC 1, i-paste ang ID sa field na Application ID. Pagkatapos punan ang:\n\n• Pangalan ng Aktibidad: lalabas sa iyong profile (laging punan).\n• Mga detalye at Estado: ang una at ikalawang linya ng teksto.\n• Laki ng grupo: kasalukuyan at pinakamataas (hindi maaaring lumampas ang kasalukuyan sa pinakamataas).\n• Oras ng simula o pagtatapos: timer o countdown.\n• Mga button: teksto na hanggang 31 character at ang link. Nakikita ng ibang user ang mga button, ikaw ay karaniwang hindi.\n• Uri ng aktibidad: Naglalaro, Nag-i-stream, Nakikinig, Nanonood, o Nakikipagkumpitensya. Para sa Nag-i-stream, gumamit ng link ng Twitch o YouTube.\n• Status: online, idle, o huwag istorbohin.</string>
+    <string name="help_images_title">Magdagdag ng mga larawan</string>
+    <string name="help_images_body">Sa mga field na Malaking larawan at Maliit na larawan, i-paste ang direktang link ng larawan, o i-tap ang icon ng larawan, piliin ang Mag-upload ng larawan, pumili ng PNG mula sa gallery, at kumpirmahin. Ia-upload ito ng app at awtomatikong pupunan ang link. Kung hindi lumalabas ang larawan, i-on ang Imgur as Image Proxy sa mga setting ng app.</string>
+    <string name="help_toggle_title">I-on ang RPC</string>
+    <string name="help_toggle_body">Sa itaas ng screen, i-on ang Paganahin ang Custom na Rpc. Lalabas ang notification ng app at, sa loob ng ilang segundo, lalabas ang aktibidad sa iyong Discord profile. Kung may babaguhin kang field habang naka-on ang RPC, i-off ito at i-on ulit.</string>
+    <string name="help_multi_title">Gumamit ng ilang RPC nang sabay</string>
+    <string name="help_multi_body">Mag-scroll sa ibaba at i-tap ang + Magdagdag pa. Hanggang 5 ang puwede. Bawat isa ay nangangailangan ng ibang Application ID (gumawa ng isang application bawat RPC sa Developer Portal), kung hindi pagsasamahin sila ng Discord sa isang aktibidad lang. Para mag-alis ng isa, i-tap ang Alisin.</string>
+    <string name="help_background_title">Panatilihing tumatakbo sa background</string>
+    <string name="help_background_body">Sa Android Settings, pumunta sa Apps, RTXTRY, Battery, at piliin ang Unrestricted. Huwag isara ang app sa pag-swipe mula sa recent apps, at sa mga telepono tulad ng Xiaomi, Samsung, at Huawei, i-lock ang app sa recents. Kung matagal na nawala ang internet, i-off at i-on ulit ang RPC.</string>
+    <string name="help_problems_title">Mga karaniwang problema</string>
+    <string name="help_problems_body">• Error 4004: nag-expire ang iyong login. Mag-log out at mag-sign in ulit (kung hindi gumana, i-clear ang data ng app).\n• Hindi lumalabas sa profile: sa Discord, tingnan kung naka-on ang pagbabahagi ng aktibidad at huwag gamitin ang status na Invisible.\n• Isa lang sa mga RPC ang lumalabas: pareho ang mga ID, gumamit ng ibang ID sa bawat isa.\n• Hindi mo nakikita ang mga button: normal iyon, ang ibang tao lang ang nakakakita.</string>
+    <string name="help_warning_title">Mahalagang babala</string>
+    <string name="help_warning_body">Nagla-log in ang app sa iyong account at kumikilos bilang Discord client, na hindi pinapayagan ng mga tuntunin ng serbisyo ng Discord. May panganib na malimitahan o ma-ban ang iyong account. Gamitin ito sa sarili mong panganib, mas mainam na gamit ang pangalawang account, at huwag kailanman ipadala ang iyong token o mga screenshot ng login sa sinuman.</string>
+</resources>

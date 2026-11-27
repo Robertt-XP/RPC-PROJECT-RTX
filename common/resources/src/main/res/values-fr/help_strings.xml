@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="help_title">Aide</string>
+    <string name="help_close">Fermer</string>
+    <string name="help_open_portal">Ouvrir le Developer Portal</string>
+    <string name="help_drawer_item">Mode d’emploi (tutoriel)</string>
+    <string name="help_screens_note">Les captures d’écran proviennent de la version portugaise de l’application.</string>
+    <string name="add_another_rpc">+ Ajouter un autre</string>
+    <string name="remove_rpc">Supprimer</string>
+    <string name="help_setup_perm_title">Accorder les autorisations</string>
+    <string name="help_setup_perm_body">Appuyez sur chaque carte de la section Mandatory (Accès requis pour l\'utilisation, Notification Access Permission et Post Notification) et accordez l’autorisation sur l’écran qui s’ouvre. Le bouton Start App Now se débloque après les deux premières. L’autorisation de notification affiche aussi l’avis de l’application pendant que le RPC est actif et aide à le maintenir en marche.</string>
+    <string name="help_setup_login_title">Se connecter avec Discord</string>
+    <string name="help_setup_login_body">Dans la section Optional, appuyez sur Compte (Se connecter avec Discord) et connectez-vous avec votre compte. Sans connexion, le RPC ne fonctionne pas. Si l’erreur 4004 apparaît plus tard, votre connexion a expiré : déconnectez-vous puis reconnectez-vous.</string>
+    <string name="help_setup_start_title">Pour commencer</string>
+    <string name="help_setup_start_body">Une fois les autorisations accordées et la connexion faite, appuyez sur Start App Now. Ensuite, sur l’écran d’accueil, ouvrez la carte Custom RPC. Là, appuyez sur le ? en haut pour voir comment créer l’ID de l’application et configurer votre activité.</string>
+    <string name="help_dev_open_title">Ouvrir le Developer Portal</string>
+    <string name="help_dev_open_body">Pour donner un ID propre au RPC, créez une application sur le site des développeurs de Discord. Appuyez sur le bouton ci-dessous (ou ouvrez discord.com/developers/applications dans votre navigateur), connectez-vous et appuyez sur New Application. Si la page est trop serrée, activez Version pour ordinateur dans le menu du navigateur.</string>
+    <string name="help_dev_name_title">Nommer l’application</string>
+    <string name="help_dev_name_body">Saisissez le nom que vous voulez afficher dans l’activité. Évitez le mot Discord dans le nom, car Discord peut le refuser. Laissez Team sur Personal, vérifiez que la case des conditions est cochée et appuyez sur Create.</string>
+    <string name="help_dev_id_title">Copier l’ID de l’application</string>
+    <string name="help_dev_id_body">Sur la page General Information, repérez l’Application ID (un nombre de 18 à 19 chiffres) et appuyez sur Copy. Vous n’avez besoin ni d’un bot ni de jetons, seulement de cet ID.</string>
+    <string name="help_fields_title">Remplir Custom RPC 1</string>
+    <string name="help_fields_body">Revenez dans l’application et, dans le bloc Custom RPC 1, collez l’ID dans le champ Application ID. Remplissez ensuite :\n\n• Nom de l\'activité : affiché sur votre profil (à toujours remplir).\n• Détails et État : la première et la deuxième ligne de texte.\n• Taille du groupe : actuelle et maximale (l’actuelle ne peut pas dépasser la maximale).\n• Heure de début ou de fin : chronomètre ou compte à rebours.\n• Boutons : texte de 31 caractères maximum et lien. Les autres utilisateurs voient les boutons ; vous, en général, non.\n• Type d’activité : Joue à, Streame, Écoute, Regarde ou Participe à. Pour Streame, utilisez un lien Twitch ou YouTube.\n• Statut : en ligne, inactif ou ne pas déranger.</string>
+    <string name="help_images_title">Ajouter des images</string>
+    <string name="help_images_body">Dans les champs Grande image et Petite image, collez le lien direct d’une image, ou appuyez sur l’icône d’image, choisissez Envoyer l’image, sélectionnez un PNG dans la galerie et confirmez. L’application l’envoie et remplit le lien pour vous. Si l’image ne s’affiche pas, activez Imgur as Image Proxy dans les paramètres de l’application.</string>
+    <string name="help_toggle_title">Activer le RPC</string>
+    <string name="help_toggle_body">En haut de l’écran, activez Activer Le Rpc personnalisé. Une notification de l’application apparaît et, en quelques secondes, l’activité s’affiche sur votre profil Discord. Si vous modifiez un champ pendant que le RPC est actif, désactivez-le puis réactivez-le.</string>
+    <string name="help_multi_title">Utiliser plusieurs RPC en même temps</string>
+    <string name="help_multi_body">Faites défiler jusqu’en bas et appuyez sur + Ajouter un autre. Vous pouvez en avoir jusqu’à 5. Chacun a besoin d’un Application ID différent (créez une application par RPC dans le Developer Portal), sinon Discord les fusionne en une seule activité. Pour en retirer un, appuyez sur Supprimer.</string>
+    <string name="help_background_title">Le garder actif en arrière-plan</string>
+    <string name="help_background_body">Dans les Paramètres Android, Applications, RTXTRY, Batterie, choisissez Sans restriction. Ne fermez pas l’application en la balayant dans les applications récentes et, sur des téléphones comme Xiaomi, Samsung et Huawei, verrouillez l’application dans les récentes. Si Internet est coupé longtemps, désactivez puis réactivez le RPC.</string>
+    <string name="help_problems_title">Problèmes courants</string>
+    <string name="help_problems_body">• Erreur 4004 : votre connexion a expiré. Déconnectez-vous puis reconnectez-vous (sinon, effacez les données de l’application).\n• Rien sur votre profil : dans Discord, vérifiez que le partage d’activité est activé et n’utilisez pas le statut Invisible.\n• Un seul RPC s’affiche : les ID sont identiques, utilisez-en un différent pour chacun.\n• Les boutons ne s’affichent pas pour vous : c’est normal, seuls les autres les voient.</string>
+    <string name="help_warning_title">Avertissement important</string>
+    <string name="help_warning_body">L’application se connecte à votre compte et se comporte comme un client Discord, ce que les conditions d’utilisation de Discord n’autorisent pas. Votre compte risque d’être limité ou banni. Utilisez-la à vos risques et périls, de préférence avec un compte secondaire, et n’envoyez jamais votre jeton ni de captures d’écran de la connexion à personne.</string>
+</resources>

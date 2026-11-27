@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="help_title">ヘルプ</string>
+    <string name="help_close">閉じる</string>
+    <string name="help_open_portal">Developer Portal を開く</string>
+    <string name="help_drawer_item">使い方（チュートリアル）</string>
+    <string name="help_screens_note">スクリーンショットはアプリのポルトガル語版のものです。</string>
+    <string name="add_another_rpc">+ もう1つ追加</string>
+    <string name="remove_rpc">削除</string>
+    <string name="help_setup_perm_title">権限を許可する</string>
+    <string name="help_setup_perm_body">Mandatory セクションの各カード（使用量へのアクセスの許可が必要です、Notification Access Permission、Post Notification）をタップし、開いた画面で権限を許可してください。Start App Now ボタンは最初の2つの権限を許可すると有効になります。通知の権限は、RPC がオンの間にアプリの通知を表示し、動作を維持するのにも役立ちます。</string>
+    <string name="help_setup_login_title">Discord でログイン</string>
+    <string name="help_setup_login_body">Optional セクションで アカウント（Discordでログイン）をタップし、アカウントでログインしてください。ログインしないと RPC は動作しません。後でエラー 4004 が表示された場合は、ログインの有効期限が切れています。ログアウトしてもう一度ログインしてください。</string>
+    <string name="help_setup_start_title">はじめに</string>
+    <string name="help_setup_start_body">権限を許可してログインしたら、Start App Now をタップします。次にホーム画面で Custom RPC カードを開き、上部の ? をタップすると、アプリケーション ID の作成方法とアクティビティの設定方法が表示されます。</string>
+    <string name="help_dev_open_title">Developer Portal を開く</string>
+    <string name="help_dev_open_body">RPC に独自の ID を持たせるには、Discord の開発者向けサイトでアプリケーションを作成します。下のボタンをタップする（またはブラウザで discord.com/developers/applications を開く）→ ログイン → New Application をタップしてください。ページが窄く見える場合は、ブラウザのメニューで「PC 版サイト」をオンにします。</string>
+    <string name="help_dev_name_title">アプリケーションに名前を付ける</string>
+    <string name="help_dev_name_body">アクティビティに表示したい名前を入力します。名前に Discord という単語は使わないでください（Discord に拒否されることがあります）。Team は Personal のままにし、利用規約のチェックボックスがオンになっていることを確認して Create をタップします。</string>
+    <string name="help_dev_id_title">アプリケーション ID をコピーする</string>
+    <string name="help_dev_id_body">General Information ページで Application ID（18〜19桁の数字）を見つけて Copy をタップします。ボットやトークンは不要で、この ID だけが必要です。</string>
+    <string name="help_fields_title">Custom RPC 1 を入力する</string>
+    <string name="help_fields_body">アプリに戻り、Custom RPC 1 のブロックで Application ID 欄に ID を貼り付けます。続けて次を入力します。\n\n• アクティビティ名：プロフィールに表示されます（必ず入力）。\n• 詳細と状態：テキストの1行目と2行目。\n• パーティの人数：現在と最大（現在の人数は最大を超えられません）。\n• 開始または終了時刻：経過タイマーまたはカウントダウン。\n• ボタン：31文字までのテキストとリンク。他のユーザーにはボタンが見えますが、自分には通常見えません。\n• アクティビティの種類：プレイ中、配信中、再生中、視聴中、競争中。配信中の場合は Twitch または YouTube のリンクを使います。\n• ステータス：オンライン、退席中、取り込み中。</string>
+    <string name="help_images_title">画像を追加する</string>
+    <string name="help_images_body">「大きい画像」と「小さい画像」の欄に画像への直接リンクを貼り付けるか、画像アイコンをタップして「画像をアップロード」を選び、ギャラリーから PNG を選んで確定します。アプリがアップロードしてリンクを自動で入力します。画像が表示されない場合は、アプリの設定で Imgur as Image Proxy をオンにしてください。</string>
+    <string name="help_toggle_title">RPC をオンにする</string>
+    <string name="help_toggle_body">画面上部で カスタムアクティビティを有効にする をオンにします。アプリの通知が表示され、数秒後にアクティビティが Discord のプロフィールに表示されます。RPC がオンの間に項目を変更した場合は、いったんオフにしてからもう一度オンにしてください。</string>
+    <string name="help_multi_title">複数の RPC を同時に使う</string>
+    <string name="help_multi_body">一番下までスクロールして + もう1つ追加 をタップします。最大5つまで追加できます。それぞれ異なる Application ID が必要です（RPC ごとに Developer Portal でアプリケーションを作成してください）。同じだと Discord が1つのアクティビティにまとめてしまいます。削除するには「削除」をタップします。</string>
+    <string name="help_background_title">バックグラウンドで動かし続ける</string>
+    <string name="help_background_body">Android の設定で「アプリ」→ RTXTRY →「バッテリー」を開き、「制限なし」を選びます。最近使ったアプリからスワイプして閉じないでください。Xiaomi、Samsung、Huawei などの端末では、最近使ったアプリの一覧でアプリをロックしてください。長時間ネットワークが切れた場合は、RPC をオフにしてからオンにし直してください。</string>
+    <string name="help_problems_title">よくある問題</string>
+    <string name="help_problems_body">• エラー 4004：ログインの有効期限が切れています。ログアウトして再ログインしてください（直らない場合はアプリのデータを消去）。\n• プロフィールに表示されない：Discord でアクティビティの共有がオンになっているか確認し、ステータスを「オフライン表示」にしないでください。\n• RPC の1つしか表示されない：ID が同じです。それぞれ異なる ID を使ってください。\n• 自分にはボタンが見えない：正常です。他の人にだけ表示されます。</string>
+    <string name="help_warning_title">重要な注意</string>
+    <string name="help_warning_body">このアプリはあなたのアカウントにログインし、Discord クライアントのように動作します。これは Discord の利用規約で許可されていません。アカウントが制限または停止されるリスクがあります。自己責任でご利用ください。できればサブアカウントを使い、トークンやログイン画面のスクリーンショットを誰にも送らないでください。</string>
+</resources>

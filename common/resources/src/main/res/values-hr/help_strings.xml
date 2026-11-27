@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="help_title">Pomoć</string>
+    <string name="help_close">Zatvori</string>
+    <string name="help_open_portal">Otvori Developer Portal</string>
+    <string name="help_drawer_item">Kako koristiti (vodič)</string>
+    <string name="help_screens_note">Snimke zaslona potječu iz portugalske verzije aplikacije.</string>
+    <string name="add_another_rpc">+ Dodaj još jedan</string>
+    <string name="remove_rpc">Ukloni</string>
+    <string name="help_setup_perm_title">Dodijelite dopuštenja</string>
+    <string name="help_setup_perm_body">Dodirnite svaku karticu u odjeljku Mandatory (Potrebna je Dozvola za upotrebu, Notification Access Permission i Post Notification) i dodijelite dopuštenje na zaslonu koji se otvori. Gumb Start App Now otključava se nakon prva dva. Dopuštenje za obavijesti također prikazuje obavijest aplikacije dok je RPC uključen i pomaže da ostane aktivan.</string>
+    <string name="help_setup_login_title">Prijavite se putem Discorda</string>
+    <string name="help_setup_login_body">U odjeljku Optional dodirnite Račun (Prijava putem Discorda) i prijavite se svojim računom. Bez prijave RPC ne radi. Ako se kasnije pojavi pogreška 4004, prijava je istekla: odjavite se i ponovno prijavite.</string>
+    <string name="help_setup_start_title">Početak</string>
+    <string name="help_setup_start_body">Kad su dopuštenja dodijeljena i prijavljeni ste, dodirnite Start App Now. Zatim na početnom zaslonu otvorite karticu Custom RPC. Tamo dodirnite ? pri vrhu da vidite kako stvoriti ID aplikacije i postaviti svoju aktivnost.</string>
+    <string name="help_dev_open_title">Otvorite Developer Portal</string>
+    <string name="help_dev_open_body">Da bi RPC imao vlastiti ID, stvorite aplikaciju na Discordovoj stranici za programere. Dodirnite gumb ispod (ili otvorite discord.com/developers/applications u pregledniku), prijavite se i dodirnite New Application. Ako stranica izgleda stisnuto, uključite Verziju za računalo u izborniku preglednika.</string>
+    <string name="help_dev_name_title">Imenujte aplikaciju</string>
+    <string name="help_dev_name_body">Upišite naziv koji želite prikazati u aktivnosti. Izbjegavajte riječ Discord u nazivu jer ga Discord može odbiti. Ostavite Team kao Personal, provjerite je li kvačica uz uvjete označena i dodirnite Create.</string>
+    <string name="help_dev_id_title">Kopirajte ID aplikacije</string>
+    <string name="help_dev_id_body">Na stranici General Information pronađite Application ID (broj od 18 do 19 znamenki) i dodirnite Copy. Ne trebaju vam bot ni tokeni, samo ovaj ID.</string>
+    <string name="help_fields_title">Ispunite Custom RPC 1</string>
+    <string name="help_fields_body">Vratite se u aplikaciju i u bloku Custom RPC 1 zalijepite ID u polje Application ID. Zatim ispunite:\n\n• Naziv aktivnosti: prikazuje se na vašem profilu (uvijek ispunite).\n• Detalji i Stanje: prvi i drugi redak teksta.\n• Veličina grupe: trenutna i maksimalna (trenutna ne smije premašiti maksimalnu).\n• Vrijeme početka ili završetka: mjerač vremena ili odbrojavanje.\n• Gumbi: tekst do 31 znaka i poveznica. Drugi korisnici vide gumbe, vi obično ne.\n• Vrsta aktivnosti: Igra, Prenosi uživo, Sluša, Gleda ili Natječe se. Za Prenosi uživo upotrijebite poveznicu na Twitch ili YouTube.\n• Status: na mreži, odsutan ili ne uznemiravaj.</string>
+    <string name="help_images_title">Dodajte slike</string>
+    <string name="help_images_body">U polja Velika slika i Mala slika zalijepite izravnu poveznicu na sliku ili dodirnite ikonu slike, odaberite Prenesi sliku, odaberite PNG iz galerije i potvrdite. Aplikacija je prenosi i sama ispunjava poveznicu. Ako se slika ne prikazuje, uključite Imgur as Image Proxy u postavkama aplikacije.</string>
+    <string name="help_toggle_title">Uključite RPC</string>
+    <string name="help_toggle_body">Pri vrhu zaslona uključite Omogući prilagođeni Rpc. Pojavit će se obavijest aplikacije i za nekoliko sekundi aktivnost će se prikazati na vašem Discord profilu. Ako promijenite neko polje dok je RPC uključen, isključite ga i ponovno uključite.</string>
+    <string name="help_multi_title">Koristite više RPC-ova odjednom</string>
+    <string name="help_multi_body">Pomaknite se do dna i dodirnite + Dodaj još jedan. Možete imati do 5. Svaki treba drukčiji Application ID (stvorite po jednu aplikaciju za svaki RPC u Developer Portalu), inače ih Discord spaja u jednu aktivnost. Za uklanjanje dodirnite Ukloni.</string>
+    <string name="help_background_title">Neka radi u pozadini</string>
+    <string name="help_background_body">U Android postavkama otvorite Aplikacije, RTXTRY, Baterija i odaberite Bez ograničenja. Ne zatvarajte aplikaciju povlačenjem iz nedavnih aplikacija, a na telefonima poput Xiaomija, Samsunga i Huaweija zaključajte aplikaciju u nedavnima. Ako internet dulje ne radi, isključite i ponovno uključite RPC.</string>
+    <string name="help_problems_title">Uobičajeni problemi</string>
+    <string name="help_problems_body">• Pogreška 4004: prijava je istekla. Odjavite se i ponovno prijavite (ako ne pomogne, izbrišite podatke aplikacije).\n• Ne prikazuje se na profilu: u Discordu provjerite je li dijeljenje aktivnosti uključeno i ne koristite status Nevidljiv.\n• Prikazuje se samo jedan RPC: ID-ovi su isti, koristite različit u svakom.\n• Ne vidite gumbe: to je normalno, vide ih samo drugi.</string>
+    <string name="help_warning_title">Važno upozorenje</string>
+    <string name="help_warning_body">Aplikacija se prijavljuje u vaš račun i ponaša kao Discord klijent, što Discordovi uvjeti korištenja ne dopuštaju. Postoji rizik da vaš račun bude ograničen ili blokiran. Koristite je na vlastitu odgovornost, po mogućnosti s dodatnim računom, i nikada nikome ne šaljite svoj token ni snimke zaslona prijave.</string>
+</resources>

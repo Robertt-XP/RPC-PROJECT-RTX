@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="help_title">Bantuan</string>
+    <string name="help_close">Tutup</string>
+    <string name="help_open_portal">Buka Developer Portal</string>
+    <string name="help_drawer_item">Cara memakai (tutorial)</string>
+    <string name="help_screens_note">Tangkapan layar berasal dari versi bahasa Portugis aplikasi ini.</string>
+    <string name="add_another_rpc">+ Tambah lagi</string>
+    <string name="remove_rpc">Hapus</string>
+    <string name="help_setup_perm_title">Berikan izin</string>
+    <string name="help_setup_perm_body">Ketuk setiap kartu di bagian Wajib (Akses Penggunaan Diperlukan, Akses Notifikasi, dan Tampilkan Notifikasi) lalu berikan izin di layar yang terbuka. Tombol Jalankan Aplikasi terbuka setelah dua izin pertama. Izin notifikasi juga menampilkan pemberitahuan aplikasi saat RPC aktif dan membantu menjaganya tetap berjalan.</string>
+    <string name="help_setup_login_title">Masuk dengan Discord</string>
+    <string name="help_setup_login_body">Di bagian Opsional, ketuk Akun (Masuk dengan Discord) dan masuk dengan akun Anda. Tanpa masuk, RPC tidak berfungsi. Jika nanti muncul error 4004, login Anda kedaluwarsa: keluar lalu masuk lagi.</string>
+    <string name="help_setup_start_title">Mulai</string>
+    <string name="help_setup_start_body">Setelah izin diberikan dan Anda masuk, ketuk Jalankan Aplikasi. Lalu, di layar utama, buka kartu Custom RPC. Di sana, ketuk tanda ? di bagian atas untuk melihat cara membuat ID aplikasi dan mengatur aktivitas Anda.</string>
+    <string name="help_dev_open_title">Buka Developer Portal</string>
+    <string name="help_dev_open_body">Agar RPC punya ID sendiri, buat aplikasi di situs pengembang Discord. Ketuk tombol di bawah (atau buka discord.com/developers/applications di browser), masuk, lalu ketuk New Application. Jika halaman terlihat sempit, aktifkan Situs desktop di menu browser.</string>
+    <string name="help_dev_name_title">Beri nama aplikasi</string>
+    <string name="help_dev_name_body">Ketik nama yang ingin ditampilkan pada aktivitas. Hindari kata Discord pada nama karena Discord bisa menolaknya. Biarkan Team sebagai Personal, pastikan kotak persyaratan dicentang, lalu ketuk Create.</string>
+    <string name="help_dev_id_title">Salin ID aplikasi</string>
+    <string name="help_dev_id_body">Di halaman General Information, cari Application ID (angka 18 sampai 19 digit) lalu ketuk Copy. Anda tidak perlu bot atau token, hanya ID ini.</string>
+    <string name="help_fields_title">Isi Custom RPC 1</string>
+    <string name="help_fields_body">Kembali ke aplikasi dan, di blok Custom RPC 1, tempel ID ke kolom ID Aplikasi. Lalu isi:\n\n• Nama Aktivitas: tampil di profil Anda (selalu isi).\n• Detail dan Status: baris teks pertama dan kedua.\n• Ukuran grup: saat ini dan maksimum (saat ini tidak boleh melebihi maksimum).\n• Waktu mulai atau selesai: penghitung waktu atau hitung mundur.\n• Tombol: teks hingga 31 karakter dan tautan. Pengguna lain melihat tombolnya, Anda biasanya tidak.\n• Jenis aktivitas: Bermain, Streaming, Mendengarkan, Menonton, atau Berkompetisi. Untuk Streaming, gunakan tautan Twitch atau YouTube.\n• Status: online, tidak aktif, atau jangan ganggu.</string>
+    <string name="help_images_title">Tambahkan gambar</string>
+    <string name="help_images_body">Di kolom Gambar besar dan Gambar kecil, tempel tautan langsung gambar, atau ketuk ikon gambar, pilih Unggah gambar, pilih PNG dari galeri, lalu konfirmasi. Aplikasi mengunggahnya dan mengisi tautan untuk Anda. Jika gambar tidak muncul, aktifkan Imgur sebagai Proxy Gambar di pengaturan aplikasi.</string>
+    <string name="help_toggle_title">Nyalakan RPC</string>
+    <string name="help_toggle_body">Di bagian atas layar, aktifkan Aktifkan Custom RPC. Notifikasi aplikasi muncul dan dalam beberapa detik aktivitas tampil di profil Discord Anda. Jika Anda mengubah kolom saat RPC aktif, matikan lalu nyalakan lagi.</string>
+    <string name="help_multi_title">Pakai beberapa RPC sekaligus</string>
+    <string name="help_multi_body">Gulir ke bawah dan ketuk + Tambah lagi. Anda bisa punya hingga 5. Masing-masing perlu ID Aplikasi yang berbeda (buat satu aplikasi per RPC di Developer Portal), jika tidak Discord akan menggabungkannya menjadi satu aktivitas. Untuk menghapus satu, ketuk Hapus.</string>
+    <string name="help_background_title">Tetap berjalan di latar belakang</string>
+    <string name="help_background_body">Di Pengaturan Android, buka Aplikasi, RTXTRY, Baterai, lalu pilih Tanpa batasan. Jangan tutup aplikasi dengan menggesernya dari aplikasi terbaru, dan di ponsel seperti Xiaomi, Samsung, dan Huawei, kunci aplikasi di daftar terbaru. Jika internet terputus lama, matikan lalu nyalakan RPC lagi.</string>
+    <string name="help_problems_title">Masalah umum</string>
+    <string name="help_problems_body">• Error 4004: login Anda kedaluwarsa. Keluar lalu masuk lagi (jika tidak berhasil, hapus data aplikasi).\n• Tidak muncul di profil: di Discord, periksa apakah berbagi aktivitas aktif dan jangan gunakan status Tak terlihat.\n• Hanya satu RPC yang muncul: ID-nya sama, gunakan ID berbeda untuk masing-masing.\n• Tombol tidak terlihat oleh Anda: itu normal, hanya orang lain yang melihatnya.</string>
+    <string name="help_warning_title">Peringatan penting</string>
+    <string name="help_warning_body">Aplikasi ini masuk ke akun Anda dan bertindak seperti klien Discord, yang tidak diizinkan oleh ketentuan layanan Discord. Ada risiko akun Anda dibatasi atau diblokir. Gunakan dengan risiko Anda sendiri, sebaiknya dengan akun kedua, dan jangan pernah mengirim token atau tangkapan layar login Anda ke siapa pun.</string>
+</resources>

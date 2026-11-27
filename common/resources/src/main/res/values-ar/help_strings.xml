@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="help_title">المساعدة</string>
+    <string name="help_close">إغلاق</string>
+    <string name="help_open_portal">فتح Developer Portal</string>
+    <string name="help_drawer_item">طريقة الاستخدام (شرح)</string>
+    <string name="help_screens_note">لقطات الشاشة من النسخة البرتغالية من التطبيق.</string>
+    <string name="add_another_rpc">+ إضافة آخر</string>
+    <string name="remove_rpc">إزالة</string>
+    <string name="help_setup_perm_title">منح الأذونات</string>
+    <string name="help_setup_perm_body">اضغط على كل بطاقة في قسم إلزامي (الوصول إلى الاستخدام مطلوب وإذن الوصول إلى الإشعارات ونشر الإشعار) وامنح الإذن في الشاشة التي تفتح. يتم تفعيل زر بدء التطبيق الآن بعد الإذنين الأولين. كما يعرض إذن الإشعارات إشعار التطبيق أثناء تشغيل RPC ويساعد في إبقائه يعمل.</string>
+    <string name="help_setup_login_title">تسجيل الدخول عبر Discord</string>
+    <string name="help_setup_login_body">في قسم اختياري، اضغط على الحساب (تسجيل الدخول عبر ديسكورد) وسجّل الدخول بحسابك. بدون تسجيل الدخول لا يعمل RPC. إذا ظهر الخطأ 4004 لاحقًا فقد انتهت صلاحية تسجيل الدخول: سجّل الخروج ثم الدخول مرة أخرى.</string>
+    <string name="help_setup_start_title">البدء</string>
+    <string name="help_setup_start_body">بعد منح الأذونات وتسجيل الدخول، اضغط على بدء التطبيق الآن. ثم افتح بطاقة RPC مخصص من الشاشة الرئيسية. هناك اضغط على علامة ? في الأعلى لتعرف كيف تنشئ معرّف التطبيق وتضبط نشاطك.</string>
+    <string name="help_dev_open_title">فتح Developer Portal</string>
+    <string name="help_dev_open_body">لكي يحصل RPC على معرّف خاص به، أنشئ تطبيقًا في موقع المطورين الخاص بـ Discord. اضغط على الزر أدناه (أو افتح discord.com/developers/applications في المتصفح)، وسجّل الدخول، ثم اضغط على New Application. إذا بدت الصفحة ضيقة، فعّل موقع سطح المكتب من قائمة المتصفح.</string>
+    <string name="help_dev_name_title">تسمية التطبيق</string>
+    <string name="help_dev_name_body">اكتب الاسم الذي تريد إظهاره في النشاط. تجنب كلمة Discord في الاسم لأن Discord قد يرفضها. اترك Team على Personal، وتأكد من تحديد مربع الشروط، ثم اضغط على Create.</string>
+    <string name="help_dev_id_title">نسخ معرّف التطبيق</string>
+    <string name="help_dev_id_body">في صفحة General Information، ابحث عن Application ID (رقم من 18 إلى 19 خانة) واضغط على Copy. لا تحتاج إلى بوت أو رموز، فقط هذا المعرّف.</string>
+    <string name="help_fields_title">تعبئة Custom RPC 1</string>
+    <string name="help_fields_body">ارجع إلى التطبيق، وفي كتلة Custom RPC 1 الصق المعرّف في حقل معرّف التطبيق. ثم املأ:\n\n• اسم النشاط: يظهر في ملفك الشخصي (املأه دائمًا).\n• التفاصيل والحالة: السطر الأول والثاني من النص.\n• حجم المجموعة: الحالي والأقصى (لا يمكن أن يتجاوز الحالي الأقصى).\n• وقت البدء أو الانتهاء: عدّاد زمني أو عدّ تنازلي.\n• الأزرار: نص حتى 31 حرفًا مع الرابط. يرى المستخدمون الآخرون الأزرار، أما أنت فعادةً لا.\n• نوع النشاط: يلعب، يبث، يستمع، يشاهد أو يتنافس. عند اختيار يبث استخدم رابط Twitch أو YouTube.\n• الحالة: متصل، خامل أو عدم الإزعاج.</string>
+    <string name="help_images_title">إضافة صور</string>
+    <string name="help_images_body">في حقلي الصورة الكبيرة والصورة الصغيرة الصق الرابط المباشر لصورة، أو اضغط على أيقونة الصورة واختر رفع صورة، ثم اختر ملف PNG من المعرض وأكّد. يرفعها التطبيق ويملأ الرابط تلقائيًا. إذا لم تظهر الصورة فعّل Imgur كوسيط للصور في إعدادات التطبيق.</string>
+    <string name="help_toggle_title">تشغيل RPC</string>
+    <string name="help_toggle_body">في أعلى الشاشة فعّل تفعيل RPC المخصص. سيظهر إشعار من التطبيق، وخلال ثوانٍ يظهر النشاط في ملفك الشخصي على Discord. إذا غيّرت أي حقل أثناء تشغيل RPC فأوقفه ثم شغّله مرة أخرى.</string>
+    <string name="help_multi_title">استخدام عدة RPC في الوقت نفسه</string>
+    <string name="help_multi_body">مرّر إلى الأسفل واضغط على + إضافة آخر. يمكنك إضافة حتى 5. يحتاج كل واحد إلى معرّف التطبيق مختلف (أنشئ تطبيقًا لكل RPC في Developer Portal) وإلا فسيدمجها Discord في نشاط واحد. لإزالة واحد اضغط على إزالة.</string>
+    <string name="help_background_title">إبقاؤه يعمل في الخلفية</string>
+    <string name="help_background_body">في إعدادات Android افتح التطبيقات ثم RTXTRY ثم البطارية واختر بدون قيود. لا تغلق التطبيق بالسحب من التطبيقات الأخيرة، وفي هواتف مثل Xiaomi وSamsung وHuawei ثبّت التطبيق في قائمة التطبيقات الأخيرة. إذا انقطع الإنترنت لفترة طويلة فأوقف RPC ثم شغّله مرة أخرى.</string>
+    <string name="help_problems_title">مشكلات شائعة</string>
+    <string name="help_problems_body">• الخطأ 4004: انتهت صلاحية تسجيل الدخول. سجّل الخروج ثم الدخول مرة أخرى (وإن لم يُجدِ فامسح بيانات التطبيق).\n• لا يظهر في الملف الشخصي: في Discord تأكد من تفعيل مشاركة النشاط ولا تستخدم حالة غير مرئي.\n• يظهر RPC واحد فقط: المعرّفات متطابقة، استخدم معرّفًا مختلفًا لكل واحد.\n• لا ترى الأزرار: هذا طبيعي، يراها الآخرون فقط.</string>
+    <string name="help_warning_title">تحذير مهم</string>
+    <string name="help_warning_body">يسجّل التطبيق الدخول إلى حسابك ويتصرف كعميل Discord، وهذا غير مسموح به في شروط خدمة Discord. هناك خطر أن يتم تقييد حسابك أو حظره. استخدمه على مسؤوليتك الخاصة، ويُفضّل بحساب ثانوي، ولا ترسل الرمز (token) الخاص بك أو لقطات شاشة تسجيل الدخول إلى أي شخص.</string>
+</resources>

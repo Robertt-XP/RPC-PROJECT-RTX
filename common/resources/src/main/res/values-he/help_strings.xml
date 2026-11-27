@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="help_title">עזרה</string>
+    <string name="help_close">סגור</string>
+    <string name="help_open_portal">פתח את Developer Portal</string>
+    <string name="help_drawer_item">איך להשתמש (מדריך)</string>
+    <string name="help_screens_note">צילומי המסך הם מהגרסה הפורטוגזית של האפליקציה.</string>
+    <string name="add_another_rpc">+ הוסף עוד אחד</string>
+    <string name="remove_rpc">הסר</string>
+    <string name="help_setup_perm_title">מתן הרשאות</string>
+    <string name="help_setup_perm_body">הקש על כל כרטיס בקטע הֶכְרֵחִי (נדרשת גישה לשימוש, הרשאת גישה להתראות ו-התראה על פוסט חדש) ותן את ההרשאה במסך שנפתח. הכפתור הפעל את האפליקציה עכשיו נפתח אחרי שתי ההרשאות הראשונות. הרשאת ההתראות גם מציגה את הודעת האפליקציה בזמן שה-RPC פעיל ועוזרת לשמור עליו פועל.</string>
+    <string name="help_setup_login_title">התחברות עם Discord</string>
+    <string name="help_setup_login_body">בקטע אופציונלי הקש על חֶשְׁבּוֹן (התחבר עם Discord) והתחבר עם החשבון שלך. בלי התחברות ה-RPC לא עובד. אם יופיע בהמשך שגיאה 4004, ההתחברות פגה: התנתק והתחבר שוב.</string>
+    <string name="help_setup_start_title">מתחילים</string>
+    <string name="help_setup_start_body">אחרי שניתנו ההרשאות והתחברת, הקש על הפעל את האפליקציה עכשיו. לאחר מכן, במסך הבית, פתח את הכרטיס RPC מותאם אישית. שם הקש על ה-? למעלה כדי לראות איך יוצרים את מזהה האפליקציה ומגדירים את הפעילות שלך.</string>
+    <string name="help_dev_open_title">פתיחת Developer Portal</string>
+    <string name="help_dev_open_body">כדי שיהיה ל-RPC מזהה משלו, צור אפליקציה באתר המפתחים של Discord. הקש על הכפתור למטה (או פתח את discord.com/developers/applications בדפדפן), התחבר והקש על New Application. אם הדף נראה צפוף, הפעל אתר למחשב בתפריט הדפדפן.</string>
+    <string name="help_dev_name_title">מתן שם לאפליקציה</string>
+    <string name="help_dev_name_body">הקלד את השם שברצונך להציג בפעילות. הימנע מהמילה Discord בשם, כי Discord עלול לדחות אותו. השאר את Team כ-Personal, ודא שתיבת התנאים מסומנת והקש על Create.</string>
+    <string name="help_dev_id_title">העתקת מזהה האפליקציה</string>
+    <string name="help_dev_id_body">בדף General Information מצא את Application ID (מספר בן 18 עד 19 ספרות) והקש על Copy. אין צורך בבוט או באסימונים, רק במזהה הזה.</string>
+    <string name="help_fields_title">מילוי Custom RPC 1</string>
+    <string name="help_fields_body">חזור לאפליקציה ובבלוק Custom RPC 1 הדבק את המזהה בשדה מזהה יישום. לאחר מכן מלא:\n\n• שם הפעילות: מופיע בפרופיל שלך (תמיד מלא).\n• פרטים ומצב: השורה הראשונה והשנייה של הטקסט.\n• גודל הקבוצה: נוכחי ומרבי (הנוכחי לא יכול לעבור את המרבי).\n• שעת התחלה או סיום: מונה זמן או ספירה לאחור.\n• כפתורים: טקסט של עד 31 תווים וקישור. משתמשים אחרים רואים את הכפתורים, אתה בדרך כלל לא.\n• סוג פעילות: משחק, משדר, מאזין, צופה או מתחרה. במשדר השתמש בקישור של Twitch או YouTube.\n• סטטוס: מחובר, לא פעיל או נא לא להפריע.</string>
+    <string name="help_images_title">הוספת תמונות</string>
+    <string name="help_images_body">בשדות תמונה גדולה ותמונה קטנה הדבק קישור ישיר לתמונה, או הקש על סמל התמונה, בחר העלאת תמונה, בחר קובץ PNG מהגלריה ואשר. האפליקציה מעלה אותו ומשלימה את הקישור בשבילך. אם התמונה לא מוצגת, הפעל את Imgur כשרת פרוקסי לתמונות בהגדרות האפליקציה.</string>
+    <string name="help_toggle_title">הפעלת ה-RPC</string>
+    <string name="help_toggle_body">בראש המסך הפעל את הפעל RPC מותאם אישית. תופיע התראה מהאפליקציה ותוך כמה שניות הפעילות תוצג בפרופיל ה-Discord שלך. אם שינית שדה בזמן שה-RPC פעיל, כבה אותו והפעל שוב.</string>
+    <string name="help_multi_title">שימוש בכמה RPC בו זמנית</string>
+    <string name="help_multi_body">גלול לתחתית והקש על + הוסף עוד אחד. אפשר עד 5. כל אחד צריך מזהה יישום שונה (צור אפליקציה לכל RPC ב-Developer Portal), אחרת Discord ימזג אותם לפעילות אחת. להסרת אחד הקש על הסר.</string>
+    <string name="help_background_title">השארה פועל ברקע</string>
+    <string name="help_background_body">בהגדרות Android היכנס ל-אפליקציות, RTXTRY, סוללה ובחר ללא הגבלה. אל תסגור את האפליקציה בהחלקה מהאפליקציות האחרונות, ובטלפונים כמו Xiaomi, Samsung ו-Huawei נעל את האפליקציה ברשימת האחרונות. אם האינטרנט מתנתק לזמן ארוך, כבה והפעל מחדש את ה-RPC.</string>
+    <string name="help_problems_title">בעיות נפוצות</string>
+    <string name="help_problems_body">• שגיאה 4004: ההתחברות פגה. התנתק והתחבר שוב (אם זה לא עוזר, נקה את נתוני האפליקציה).\n• לא מופיע בפרופיל: ב-Discord ודא ששיתוף פעילות מופעל ואל תשתמש בסטטוס בלתי נראה.\n• מופיע רק אחד מה-RPC: המזהים זהים, השתמש במזהה שונה בכל אחד.\n• אתה לא רואה את הכפתורים: זה נורמלי, רק אחרים רואים אותם.</string>
+    <string name="help_warning_title">אזהרה חשובה</string>
+    <string name="help_warning_body">האפליקציה מתחברת לחשבון שלך ופועלת כמו לקוח של Discord, מה שתנאי השימוש של Discord אינם מתירים. קיים סיכון שהחשבון שלך יוגבל או ייחסם. השימוש באחריותך, רצוי עם חשבון משני, ולעולם אל תשלח את האסימון שלך או צילומי מסך של ההתחברות לאף אחד.</string>
+</resources>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="help_title">Pomoc</string>
+    <string name="help_close">Zamknij</string>
+    <string name="help_open_portal">Otwórz Developer Portal</string>
+    <string name="help_drawer_item">Jak używać (samouczek)</string>
+    <string name="help_screens_note">Zrzuty ekranu pochodzą z portugalskiej wersji aplikacji.</string>
+    <string name="add_another_rpc">+ Dodaj kolejny</string>
+    <string name="remove_rpc">Usuń</string>
+    <string name="help_setup_perm_title">Przyznaj uprawnienia</string>
+    <string name="help_setup_perm_body">Dotknij każdej karty w sekcji Obowiązkowy (Wymagany Dostęp do Informacji o Użyciu, Dostęp do powiadomień i Wyślij powiadomienie) i przyznaj uprawnienie na ekranie, który się otworzy. Przycisk Uruchom aplikacje odblokuje się po dwóch pierwszych. Uprawnienie do powiadomień pokazuje też komunikat aplikacji, gdy RPC jest włączone, i pomaga utrzymać je w działaniu.</string>
+    <string name="help_setup_login_title">Zaloguj się przez Discord</string>
+    <string name="help_setup_login_body">W sekcji Opcjonalny dotknij Konto (Zaloguj Przez Discorda) i zaloguj się na swoje konto. Bez logowania RPC nie działa. Jeśli później pojawi się błąd 4004, logowanie wygasło: wyloguj się i zaloguj ponownie.</string>
+    <string name="help_setup_start_title">Zaczynamy</string>
+    <string name="help_setup_start_body">Gdy uprawnienia są przyznane i jesteś zalogowany, dotknij Uruchom aplikacje. Następnie na ekranie głównym otwórz kartę Własne RPC. Tam dotknij ? u góry, aby zobaczyć, jak utworzyć ID aplikacji i skonfigurować aktywność.</string>
+    <string name="help_dev_open_title">Otwórz Developer Portal</string>
+    <string name="help_dev_open_body">Aby RPC miało własne ID, utwórz aplikację na stronie dla deweloperów Discorda. Dotknij przycisku poniżej (lub otwórz discord.com/developers/applications w przeglądarce), zaloguj się i dotknij New Application. Jeśli strona wygląda ściśnięta, włącz Wersję na komputer w menu przeglądarki.</string>
+    <string name="help_dev_name_title">Nadaj aplikacji nazwę</string>
+    <string name="help_dev_name_body">Wpisz nazwę, którą chcesz pokazać w aktywności. Unikaj słowa Discord w nazwie, bo Discord może ją odrzucić. Zostaw Team jako Personal, upewnij się, że pole z warunkami jest zaznaczone, i dotknij Create.</string>
+    <string name="help_dev_id_title">Skopiuj ID aplikacji</string>
+    <string name="help_dev_id_body">Na stronie General Information znajdź Application ID (liczba o 18–19 cyfrach) i dotknij Copy. Nie potrzebujesz bota ani tokenów, tylko tego ID.</string>
+    <string name="help_fields_title">Wypełnij Custom RPC 1</string>
+    <string name="help_fields_body">Wróć do aplikacji i w bloku Custom RPC 1 wklej ID w pole ID Aplikacji. Następnie wypełnij:\n\n• Nazwa Aktywności: widoczna na profilu (zawsze wypełniaj).\n• Szczegóły i Stan: pierwsza i druga linia tekstu.\n• Rozmiar grupy: bieżący i maksymalny (bieżący nie może przekraczać maksymalnego).\n• Czas rozpoczęcia lub zakończenia: licznik czasu albo odliczanie.\n• Przyciski: tekst do 31 znaków oraz link. Inni użytkownicy widzą przyciski, ty zwykle nie.\n• Typ aktywności: Gra w, Streamuje, Słucha, Ogląda lub Rywalizuje w. Dla Streamuje użyj linku do Twitcha lub YouTube.\n• Status: online, zaraz wracam lub nie przeszkadzać.</string>
+    <string name="help_images_title">Dodaj obrazy</string>
+    <string name="help_images_body">W polach Duży obraz i Mały obraz wklej bezpośredni link do obrazu albo dotknij ikony obrazu, wybierz Prześlij obraz, wskaż plik PNG z galerii i potwierdź. Aplikacja prześle go i sama uzupełni link. Jeśli obraz się nie wyświetla, włącz Imgur jako Proxy Obrazu w ustawieniach aplikacji.</string>
+    <string name="help_toggle_title">Włącz RPC</string>
+    <string name="help_toggle_body">U góry ekranu włącz Włącz Dostosowane RPC. Pojawi się powiadomienie aplikacji, a po kilku sekundach aktywność wyświetli się na twoim profilu Discord. Jeśli zmienisz pole przy włączonym RPC, wyłącz je i włącz ponownie.</string>
+    <string name="help_multi_title">Używaj kilku RPC naraz</string>
+    <string name="help_multi_body">Przewiń na sam dół i dotknij + Dodaj kolejny. Możesz mieć do 5. Każde wymaga innego ID Aplikacji (utwórz osobną aplikację dla każdego RPC w Developer Portal), w przeciwnym razie Discord połączy je w jedną aktywność. Aby usunąć jedno, dotknij Usuń.</string>
+    <string name="help_background_title">Utrzymaj działanie w tle</string>
+    <string name="help_background_body">W Ustawieniach Androida wybierz Aplikacje, RTXTRY, Bateria, a następnie Bez ograniczeń. Nie zamykaj aplikacji przesunięciem w ostatnich aplikacjach, a na telefonach takich jak Xiaomi, Samsung i Huawei zablokuj aplikację w ostatnich. Jeśli internet nie działa przez dłuższy czas, wyłącz i włącz RPC ponownie.</string>
+    <string name="help_problems_title">Częste problemy</string>
+    <string name="help_problems_body">• Błąd 4004: logowanie wygasło. Wyloguj się i zaloguj ponownie (jeśli to nie pomoże, wyczyść dane aplikacji).\n• Nie widać na profilu: w Discordzie sprawdź, czy udostępnianie aktywności jest włączone, i nie używaj statusu Niewidoczny.\n• Widać tylko jedno z RPC: ID są takie same, użyj innego w każdym.\n• Nie widzisz przycisków: to normalne, widzą je tylko inni.</string>
+    <string name="help_warning_title">Ważne ostrzeżenie</string>
+    <string name="help_warning_body">Aplikacja loguje się na twoje konto i zachowuje się jak klient Discorda, na co regulamin Discorda nie pozwala. Istnieje ryzyko ograniczenia lub zablokowania konta. Używasz jej na własne ryzyko, najlepiej z kontem dodatkowym, i nigdy nie wysyłaj nikomu swojego tokena ani zrzutów ekranu logowania.</string>
+</resources>

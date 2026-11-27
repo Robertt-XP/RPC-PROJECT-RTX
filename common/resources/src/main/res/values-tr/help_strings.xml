@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="help_title">Yardım</string>
+    <string name="help_close">Kapat</string>
+    <string name="help_open_portal">Developer Portal’ı aç</string>
+    <string name="help_drawer_item">Nasıl kullanılır (öğretici)</string>
+    <string name="help_screens_note">Ekran görüntüleri uygulamanın Portekizce sürümünden alınmıştır.</string>
+    <string name="add_another_rpc">+ Başka ekle</string>
+    <string name="remove_rpc">Kaldır</string>
+    <string name="help_setup_perm_title">İzinleri verin</string>
+    <string name="help_setup_perm_body">Zorunlu bölümündeki her karta (Kullanım Erişimi Gerekli, Bildirim Erişim İzni ve Bildirim İzni) dokunun ve açılan ekranda izni verin. Uygulamayı Başlat düğmesi ilk ikisinden sonra etkinleşir. Bildirim izni, RPC açıkken uygulamanın bildirimini de gösterir ve çalışır durumda kalmasına yardımcı olur.</string>
+    <string name="help_setup_login_title">Discord ile giriş yapın</string>
+    <string name="help_setup_login_body">İsteğe Bağlı bölümünde Hesap (Discord ile Giriş Yap) öğesine dokunun ve hesabınızla giriş yapın. Giriş yapmadan RPC çalışmaz. Daha sonra 4004 hatası çıkarsa girişinizin süresi dolmuş demektir: çıkış yapıp tekrar giriş yapın.</string>
+    <string name="help_setup_start_title">Başlarken</string>
+    <string name="help_setup_start_body">İzinler verilip giriş yapıldıktan sonra Uygulamayı Başlat öğesine dokunun. Ardından ana ekranda Özel RPC kartını açın. Orada, uygulama kimliğinin nasıl oluşturulacağını ve etkinliğinizi nasıl ayarlayacağınızı görmek için üstteki ? simgesine dokunun.</string>
+    <string name="help_dev_open_title">Developer Portal’ı açın</string>
+    <string name="help_dev_open_body">RPC’ye kendi kimliğini vermek için Discord’un geliştirici sitesinde bir uygulama oluşturun. Aşağıdaki düğmeye dokunun (veya tarayıcıda discord.com/developers/applications adresini açın), giriş yapın ve New Application düğmesine dokunun. Sayfa sıkışık görünürse tarayıcı menüsünden Masaüstü sitesi seçeneğini açın.</string>
+    <string name="help_dev_name_title">Uygulamaya ad verin</string>
+    <string name="help_dev_name_body">Etkinlikte göstermek istediğiniz adı yazın. Adda Discord kelimesini kullanmaktan kaçının, çünkü Discord reddedebilir. Team’i Personal olarak bırakın, koşullar kutusunun işaretli olduğundan emin olun ve Create düğmesine dokunun.</string>
+    <string name="help_dev_id_title">Uygulama kimliğini kopyalayın</string>
+    <string name="help_dev_id_body">General Information sayfasında Application ID’yi (18-19 haneli bir sayı) bulun ve Copy düğmesine dokunun. Bota veya token’a gerek yok, yalnızca bu kimlik yeterli.</string>
+    <string name="help_fields_title">Custom RPC 1’i doldurun</string>
+    <string name="help_fields_body">Uygulamaya dönün ve Custom RPC 1 bloğunda kimliği Uygulama ID\'si alanına yapıştırın. Sonra şunları doldurun:\n\n• Etkinlik Adı: profilinizde görünür (her zaman doldurun).\n• Ayrıntılar ve Durum: metnin ilk ve ikinci satırı.\n• Grup boyutu: mevcut ve en fazla (mevcut, en fazla değeri aşamaz).\n• Başlangıç veya bitiş saati: geçen süre sayacı ya da geri sayım.\n• Düğmeler: en fazla 31 karakterlik metin ve bağlantı. Diğer kullanıcılar düğmeleri görür, siz genellikle görmezsiniz.\n• Etkinlik türü: Oynuyor, Yayın yapıyor, Dinliyor, İzliyor veya Yarışıyor. Yayın yapıyor için Twitch veya YouTube bağlantısı kullanın.\n• Durum: çevrimiçi, boşta veya rahatsız etmeyin.</string>
+    <string name="help_images_title">Resim ekleyin</string>
+    <string name="help_images_body">Büyük resim ve Küçük resim alanlarına bir resmin doğrudan bağlantısını yapıştırın ya da resim simgesine dokunun, Resim yükle seçeneğini seçin, galeriden bir PNG seçin ve onaylayın. Uygulama onu yükler ve bağlantıyı sizin için doldurur. Resim görünmezse uygulama ayarlarında Imgur Görsel Proxy Kullan seçeneğini açın.</string>
+    <string name="help_toggle_title">RPC’yi açın</string>
+    <string name="help_toggle_body">Ekranın üstünde Özel RPC\'yi Etkinleştir seçeneğini açın. Uygulamanın bir bildirimi görünür ve birkaç saniye içinde etkinlik Discord profilinizde belirir. RPC açıkken bir alanı değiştirirseniz kapatıp tekrar açın.</string>
+    <string name="help_multi_title">Aynı anda birden fazla RPC kullanın</string>
+    <string name="help_multi_body">En alta kaydırın ve + Başka ekle düğmesine dokunun. En fazla 5 tane olabilir. Her birinin farklı bir Uygulama ID\'si değeri olmalı (her RPC için Developer Portal’da ayrı bir uygulama oluşturun), aksi halde Discord hepsini tek bir etkinlikte birleştirir. Birini kaldırmak için Kaldır düğmesine dokunun.</string>
+    <string name="help_background_title">Arka planda çalışır durumda tutun</string>
+    <string name="help_background_body">Android Ayarları’nda Uygulamalar, RTXTRY, Pil bölümüne gidin ve Kısıtlama yok seçeneğini seçin. Uygulamayı son uygulamalardan kaydırarak kapatmayın; Xiaomi, Samsung ve Huawei gibi telefonlarda uygulamayı son uygulamalarda kilitleyin. İnternet uzun süre kesilirse RPC’yi kapatıp tekrar açın.</string>
+    <string name="help_problems_title">Sık karşılaşılan sorunlar</string>
+    <string name="help_problems_body">• 4004 hatası: girişinizin süresi doldu. Çıkış yapıp tekrar giriş yapın (olmazsa uygulama verilerini temizleyin).\n• Profilinizde görünmüyor: Discord’da etkinlik paylaşımının açık olduğunu kontrol edin ve Görünmez durumunu kullanmayın.\n• RPC’lerden yalnızca biri görünüyor: kimlikler aynı, her birinde farklı bir kimlik kullanın.\n• Düğmeleri siz göremiyorsunuz: bu normal, yalnızca başkaları görür.</string>
+    <string name="help_warning_title">Önemli uyarı</string>
+    <string name="help_warning_body">Uygulama hesabınıza giriş yapar ve bir Discord istemcisi gibi davranır; Discord’un kullanım koşulları buna izin vermez. Hesabınızın kısıtlanması veya yasaklanması riski vardır. Kendi sorumluluğunuzda kullanın, tercihen ikinci bir hesapla ve token’ınızı ya da giriş ekran görüntülerini asla kimseye göndermeyin.</string>
+</resources>

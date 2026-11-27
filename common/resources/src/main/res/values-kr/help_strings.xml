@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="help_title">도움말</string>
+    <string name="help_close">닫기</string>
+    <string name="help_open_portal">Developer Portal 열기</string>
+    <string name="help_drawer_item">사용 방법(튜토리얼)</string>
+    <string name="help_screens_note">스크린샷은 앱의 포르투갈어 버전입니다.</string>
+    <string name="add_another_rpc">+ 하나 더 추가</string>
+    <string name="remove_rpc">삭제</string>
+    <string name="help_setup_perm_title">권한 허용하기</string>
+    <string name="help_setup_perm_body">필수 섹션의 각 카드(사용 권한 필요, 알림 액세스 권한, 알림 게시)를 탭하고 열리는 화면에서 권한을 허용하세요. 지금 앱 시작 버튼은 처음 두 권한을 허용한 뒤에 활성화됩니다. 알림 권한은 RPC가 켜져 있는 동안 앱 알림을 표시하고 계속 실행되도록 돕습니다.</string>
+    <string name="help_setup_login_title">Discord로 로그인</string>
+    <string name="help_setup_login_body">선택 섹션에서 계정(Discord로 로그인)를 탭하고 계정으로 로그인하세요. 로그인하지 않으면 RPC가 작동하지 않습니다. 나중에 오류 4004가 나타나면 로그인이 만료된 것입니다. 로그아웃한 뒤 다시 로그인하세요.</string>
+    <string name="help_setup_start_title">시작하기</string>
+    <string name="help_setup_start_body">권한을 허용하고 로그인했다면 지금 앱 시작를 탭하세요. 그다음 홈 화면에서 사용자 정의 RPC 카드를 열고, 위쪽의 ?를 탭하면 애플리케이션 ID를 만드는 방법과 활동을 설정하는 방법을 볼 수 있습니다.</string>
+    <string name="help_dev_open_title">Developer Portal 열기</string>
+    <string name="help_dev_open_body">RPC에 고유한 ID를 부여하려면 Discord 개발자 사이트에서 애플리케이션을 만드세요. 아래 버튼을 탭하거나(또는 브라우저에서 discord.com/developers/applications 열기), 로그인한 뒤 New Application을 탭합니다. 페이지가 좁게 보이면 브라우저 메뉴에서 데스크톱 사이트를 켜세요.</string>
+    <string name="help_dev_name_title">애플리케이션 이름 정하기</string>
+    <string name="help_dev_name_body">활동에 표시하고 싶은 이름을 입력하세요. 이름에 Discord라는 단어는 사용하지 마세요. Discord에서 거부할 수 있습니다. Team은 Personal로 두고, 약관 체크박스가 선택되어 있는지 확인한 뒤 Create를 탭하세요.</string>
+    <string name="help_dev_id_title">애플리케이션 ID 복사하기</string>
+    <string name="help_dev_id_body">General Information 페이지에서 Application ID(18~19자리 숫자)를 찾아 Copy를 탭하세요. 봇이나 토큰은 필요 없고 이 ID만 있으면 됩니다.</string>
+    <string name="help_fields_title">Custom RPC 1 입력하기</string>
+    <string name="help_fields_body">앱으로 돌아가 Custom RPC 1 블록의 애플리케이션 ID 입력란에 ID를 붙여 넣으세요. 그다음 다음 항목을 입력합니다.\n\n• 활동 이름: 프로필에 표시됩니다(항상 입력하세요).\n• 세부 정보와 상태: 텍스트의 첫째 줄과 둘째 줄.\n• 파티 크기: 현재와 최대(현재 인원은 최대를 넘을 수 없습니다).\n• 시작 또는 종료 시간: 경과 타이머 또는 카운트다운.\n• 버튼: 31자 이하의 텍스트와 링크. 다른 사용자에게는 버튼이 보이지만 본인에게는 보통 보이지 않습니다.\n• 활동 유형: 플레이 중, 스트리밍 중, 듣는 중, 시청 중, 경쟁 중. 스트리밍 중은 Twitch 또는 YouTube 링크를 사용하세요.\n• 상태: 온라인, 자리 비움, 방해 금지.</string>
+    <string name="help_images_title">이미지 추가하기</string>
+    <string name="help_images_body">큰 이미지와 작은 이미지 입력란에 이미지의 직접 링크를 붙여 넣거나, 이미지 아이콘을 탭하고 이미지 업로드를 선택한 뒤 갤러리에서 PNG를 골라 확인하세요. 앱이 업로드하고 링크를 자동으로 채웁니다. 이미지가 보이지 않으면 앱 설정에서 이미지 프록시로 Imgur 사용을(를) 켜세요.</string>
+    <string name="help_toggle_title">RPC 켜기</string>
+    <string name="help_toggle_body">화면 위쪽에서 사용자 정의 RPC 활성화을(를) 켜세요. 앱 알림이 나타나고 몇 초 뒤 활동이 Discord 프로필에 표시됩니다. RPC가 켜진 상태에서 항목을 바꿨다면 껐다가 다시 켜세요.</string>
+    <string name="help_multi_title">여러 RPC 동시에 사용하기</string>
+    <string name="help_multi_body">맨 아래로 스크롤해 + 하나 더 추가를 탭하세요. 최대 5개까지 가능합니다. 각각 서로 다른 애플리케이션 ID가 필요하며(RPC마다 Developer Portal에서 애플리케이션을 하나씩 만드세요), 그렇지 않으면 Discord가 하나의 활동으로 합칩니다. 삭제하려면 삭제를 탭하세요.</string>
+    <string name="help_background_title">백그라운드에서 계속 실행하기</string>
+    <string name="help_background_body">Android 설정에서 앱, RTXTRY, 배터리로 이동해 제한 없음을 선택하세요. 최근 앱 목록에서 앱을 밀어서 닫지 마세요. Xiaomi, Samsung, Huawei 같은 기기에서는 최근 앱 목록에서 앱을 잠그세요. 인터넷이 오래 끊겼다면 RPC를 껐다가 다시 켜세요.</string>
+    <string name="help_problems_title">자주 발생하는 문제</string>
+    <string name="help_problems_body">• 오류 4004: 로그인이 만료되었습니다. 로그아웃한 뒤 다시 로그인하세요(해결되지 않으면 앱 데이터를 삭제하세요).\n• 프로필에 나타나지 않음: Discord에서 활동 공유가 켜져 있는지 확인하고 오프라인 표시 상태는 사용하지 마세요.\n• RPC 중 하나만 표시됨: ID가 같습니다. 각각 다른 ID를 사용하세요.\n• 본인에게 버튼이 보이지 않음: 정상입니다. 다른 사람에게만 보입니다.</string>
+    <string name="help_warning_title">중요 경고</string>
+    <string name="help_warning_body">이 앱은 사용자의 계정에 로그인해 Discord 클라이언트처럼 동작하며, 이는 Discord 서비스 약관에서 허용되지 않습니다. 계정이 제한되거나 정지될 위험이 있습니다. 본인 책임하에 사용하고, 가능하면 보조 계정을 사용하세요. 토큰이나 로그인 화면 스크린샷은 누구에게도 보내지 마세요.</string>
+</resources>

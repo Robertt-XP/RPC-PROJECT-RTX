@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="help_title">Help</string>
+    <string name="help_close">Sluiten</string>
+    <string name="help_open_portal">Developer Portal openen</string>
+    <string name="help_drawer_item">Hoe te gebruiken (tutorial)</string>
+    <string name="help_screens_note">De schermafbeeldingen komen uit de Portugese versie van de app.</string>
+    <string name="add_another_rpc">+ Nog een toevoegen</string>
+    <string name="remove_rpc">Verwijderen</string>
+    <string name="help_setup_perm_title">De machtigingen verlenen</string>
+    <string name="help_setup_perm_body">Tik op elke kaart in het gedeelte Mandatory (Usage Access Required, Notification Access Permission en Post Notification) en verleen de machtiging op het scherm dat opent. De knop Start App Now wordt na de eerste twee ontgrendeld. De meldingsmachtiging toont ook de melding van de app terwijl de RPC aan staat en helpt hem draaiende te houden.</string>
+    <string name="help_setup_login_title">Inloggen met Discord</string>
+    <string name="help_setup_login_body">Tik in het gedeelte Optional op Account (Login met Discord) en log in met je account. Zonder inloggen werkt de RPC niet. Verschijnt later fout 4004, dan is je login verlopen: log uit en log opnieuw in.</string>
+    <string name="help_setup_start_title">Aan de slag</string>
+    <string name="help_setup_start_body">Zijn de machtigingen verleend en ben je ingelogd, tik dan op Start App Now. Open daarna op het startscherm de kaart Custom RPC. Tik daar bovenaan op het ? om te zien hoe je de applicatie-ID maakt en je activiteit instelt.</string>
+    <string name="help_dev_open_title">De Developer Portal openen</string>
+    <string name="help_dev_open_body">Maak om de RPC een eigen ID te geven een applicatie aan op de ontwikkelaarssite van Discord. Tik op de knop hieronder (of open discord.com/developers/applications in je browser), log in en tik op New Application. Ziet de pagina er krap uit, zet dan Desktopsite aan in het browsermenu.</string>
+    <string name="help_dev_name_title">De applicatie een naam geven</string>
+    <string name="help_dev_name_body">Typ de naam die je in de activiteit wilt tonen. Vermijd het woord Discord in de naam, want Discord kan het weigeren. Laat Team op Personal staan, controleer of het vakje met de voorwaarden is aangevinkt en tik op Create.</string>
+    <string name="help_dev_id_title">De applicatie-ID kopiëren</string>
+    <string name="help_dev_id_body">Zoek op de pagina General Information de Application ID (een getal van 18 tot 19 cijfers) en tik op Copy. Je hebt geen bot of tokens nodig, alleen deze ID.</string>
+    <string name="help_fields_title">Custom RPC 1 invullen</string>
+    <string name="help_fields_body">Ga terug naar de app en plak in het blok Custom RPC 1 de ID in het veld Application ID. Vul daarna in:\n\n• Naam Activieit: wordt op je profiel getoond (altijd invullen).\n• Details en Status: de eerste en tweede tekstregel.\n• Groepsgrootte: huidig en maximaal (huidig mag het maximum niet overschrijden).\n• Start- of eindtijd: teller of aftelling.\n• Knoppen: tekst van maximaal 31 tekens plus de link. Andere gebruikers zien de knoppen, jij meestal niet.\n• Activiteitstype: Speelt, Streamt, Luistert naar, Kijkt naar of Neemt deel aan een wedstrijd. Gebruik bij Streamt een Twitch- of YouTube-link.\n• Status: online, afwezig of niet storen.</string>
+    <string name="help_images_title">Afbeeldingen toevoegen</string>
+    <string name="help_images_body">Plak in de velden Grote afbeelding en Kleine afbeelding de directe link naar een afbeelding, of tik op het afbeeldingspictogram, kies Afbeelding uploaden, selecteer een PNG uit je galerij en bevestig. De app uploadt hem en vult de link voor je in. Verschijnt de afbeelding niet, zet dan Imgur as Image Proxy aan in de app-instellingen.</string>
+    <string name="help_toggle_title">De RPC aanzetten</string>
+    <string name="help_toggle_body">Zet bovenaan het scherm Zet Custom Rpc aan aan. Er verschijnt een melding van de app en binnen enkele seconden staat de activiteit op je Discord-profiel. Wijzig je een veld terwijl de RPC aan staat, zet hem dan uit en weer aan.</string>
+    <string name="help_multi_title">Meerdere RPC\'s tegelijk gebruiken</string>
+    <string name="help_multi_body">Scroll naar beneden en tik op + Nog een toevoegen. Je kunt er maximaal 5 hebben. Elke heeft een andere Application ID nodig (maak per RPC een applicatie in de Developer Portal), anders voegt Discord ze samen tot één activiteit. Tik op Verwijderen om er een te verwijderen.</string>
+    <string name="help_background_title">Op de achtergrond laten draaien</string>
+    <string name="help_background_body">Kies in de Android-instellingen bij Apps, RTXTRY, Batterij de optie Onbeperkt. Veeg de app niet weg uit recente apps en vergrendel de app op telefoons zoals Xiaomi, Samsung en Huawei in het recente-appsoverzicht. Valt het internet lang uit, zet de RPC dan uit en weer aan.</string>
+    <string name="help_problems_title">Veelvoorkomende problemen</string>
+    <string name="help_problems_body">• Fout 4004: je login is verlopen. Log uit en log opnieuw in (helpt dat niet, wis dan de app-gegevens).\n• Verschijnt niet op je profiel: controleer in Discord of het delen van activiteiten aan staat en gebruik niet de status Onzichtbaar.\n• Slechts één van de RPC\'s wordt getoond: de ID\'s zijn gelijk, gebruik bij elk een andere.\n• De knoppen zie je zelf niet: dat is normaal, alleen anderen zien ze.</string>
+    <string name="help_warning_title">Belangrijke waarschuwing</string>
+    <string name="help_warning_body">De app logt in op je account en gedraagt zich als een Discord-client, wat de gebruiksvoorwaarden van Discord niet toestaan. Er is een risico dat je account wordt beperkt of geblokkeerd. Gebruik op eigen risico, bij voorkeur met een tweede account, en stuur je token of schermafbeeldingen van het inloggen nooit naar anderen.</string>
+</resources>
