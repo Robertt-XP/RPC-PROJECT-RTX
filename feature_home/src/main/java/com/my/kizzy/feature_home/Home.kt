@@ -77,8 +77,6 @@ import com.my.kizzy.feature_rpc_base.services.KizzyTileService
 import com.my.kizzy.feature_settings.SettingsDrawer
 import com.my.kizzy.resources.R
 import com.my.kizzy.ui.components.ChipSection
-import com.my.kizzy.ui.components.HelpIconButton
-import com.my.kizzy.ui.components.HelpTopic
 import com.my.kizzy.ui.components.UpdateDialog
 import kotlinx.coroutines.launch
 
@@ -171,7 +169,6 @@ fun Home(
                         }
                     },
                     actions = {
-                        HelpIconButton(topic = HelpTopic.Full)
                         if (showBadge) {
                             BadgedBox(
                                 badge = {
@@ -251,7 +248,7 @@ fun Home(
                     Text(
                         text = stringResource(id = R.string.features),
                         style = MaterialTheme.typography.headlineMedium,
-                        modifier = Modifier.padding(start = 15.dp, top = 8.dp)
+                        modifier = Modifier.padding(start = 15.dp)
                     )
                 }
                 item {

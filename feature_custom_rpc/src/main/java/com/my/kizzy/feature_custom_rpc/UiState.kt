@@ -29,9 +29,5 @@ data class UiState(
     val showStopTimeStampsPickerDialog: Boolean = false,
     val statusIsExpanded: Boolean = false,
     val platformIsExpanded: Boolean = false,
-    val rpcConfig: RpcConfig = RpcConfig(),
-    val extraRpcConfigs: List<RpcConfig> = emptyList()
+    val rpcConfig: RpcConfig = RpcConfig()
 )
-
-/** Máximo de Custom RPCs ao mesmo tempo (o principal + os extras). */
-const val MAX_CUSTOM_RPCS = 5

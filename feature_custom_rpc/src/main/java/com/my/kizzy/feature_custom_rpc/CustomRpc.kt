@@ -13,10 +13,8 @@
 package com.my.kizzy.feature_custom_rpc
 
 import android.content.Intent
-import android.content.Context
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.clickable
-import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -25,7 +23,6 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.LazyListScope
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.EditCalendar
@@ -45,7 +42,6 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.material3.rememberTopAppBarState
 import androidx.compose.runtime.Composable
@@ -54,16 +50,13 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
 import com.my.kizzy.data.rpc.Constants
 import com.my.kizzy.data.rpc.Constants.MAX_ALLOWED_CHARACTER_LENGTH
 import com.my.kizzy.data.utils.uriToFile
@@ -78,7 +71,6 @@ import com.my.kizzy.feature_custom_rpc.components.sheet.RequestStoragePermission
 import com.my.kizzy.feature_custom_rpc.components.sheet.SaveConfigDialog
 import com.my.kizzy.feature_custom_rpc.components.sheet.ShareConfig
 import com.my.kizzy.feature_custom_rpc.components.sheet.dataToString
-import com.my.kizzy.feature_custom_rpc.components.sheet.listToString
 import com.my.kizzy.feature_rpc_base.AppUtils
 import com.my.kizzy.feature_rpc_base.services.AppDetectionService
 import com.my.kizzy.feature_rpc_base.services.CustomRpcService
@@ -88,10 +80,7 @@ import com.my.kizzy.preference.Prefs
 import com.my.kizzy.resources.R
 import com.my.kizzy.ui.components.BackButton
 import com.my.kizzy.ui.components.RpcField
-import com.my.kizzy.ui.components.HelpIconButton
-import com.my.kizzy.ui.components.HelpTopic
 import com.my.kizzy.ui.components.SwitchBar
-import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.launch
 import kotlinx.serialization.json.Json
 
@@ -202,7 +191,6 @@ fun CustomRpcScreen(
                 navigationIcon = { BackButton { onBackPressed() } },
                 scrollBehavior = scrollBehavior,
                 actions = {
-                    HelpIconButton(topic = HelpTopic.CustomRpc)
                     IconButton(onClick = { onEvent(UiEvent.TriggerBottomSheet) }) {
                         Icon(
                             imageVector = Icons.Default.MoreVert,
@@ -221,18 +209,6 @@ fun CustomRpcScreen(
     }
 }
 
-/**
- * Estados de menus/diálogos de CADA formulário de RPC (cada um tem os seus,
- * assim abrir o calendário/menu de um não abre o dos outros).
- */
-private class FormFlags {
-    var activityTypeIsExpanded by mutableStateOf(false)
-    var statusIsExpanded by mutableStateOf(false)
-    var platformIsExpanded by mutableStateOf(false)
-    var showStartTimeStampsPickerDialog by mutableStateOf(false)
-    var showStopTimeStampsPickerDialog by mutableStateOf(false)
-}
-
 @Composable
 private fun RpcTextFieldsColumn(
     onEvent: (UiEvent) -> Unit,
@@ -244,7 +220,6 @@ private fun RpcTextFieldsColumn(
     var isCustomRpcEnabled by remember {
         mutableStateOf(AppUtils.customRpcRunning())
     }
-    val formFlags = remember { List(MAX_CUSTOM_RPCS) { FormFlags() } }
     LazyColumn(
         modifier = Modifier.fillMaxSize()
     ) {
@@ -261,11 +236,8 @@ private fun RpcTextFieldsColumn(
                         context.stopService(Intent(context, ExperimentalRpc::class.java))
                         val intent = Intent(context, CustomRpcService::class.java)
                         val string = uiState.rpcConfig.dataToString()
-                        val extras = uiState.extraRpcConfigs.listToString()
                         intent.putExtra("RPC", string)
-                        intent.putExtra("RPC_EXTRAS", extras)
                         Prefs[Prefs.LAST_RUN_CUSTOM_RPC] = string
-                        Prefs[Prefs.LAST_RUN_CUSTOM_RPC_EXTRAS] = extras
                         context.startService(intent)
                     }
 
@@ -273,125 +245,7 @@ private fun RpcTextFieldsColumn(
                 }
             }
         }
-
-        val allConfigs = listOf(uiState.rpcConfig) + uiState.extraRpcConfigs
-        allConfigs.forEachIndexed { index, config ->
-            val flags = formFlags[index]
-            val formState = uiState.copy(
-                rpcConfig = config,
-                activityTypeIsExpanded = flags.activityTypeIsExpanded,
-                statusIsExpanded = flags.statusIsExpanded,
-                platformIsExpanded = flags.platformIsExpanded,
-                showStartTimeStampsPickerDialog = flags.showStartTimeStampsPickerDialog,
-                showStopTimeStampsPickerDialog = flags.showStopTimeStampsPickerDialog
-            )
-            val formEvent: (UiEvent) -> Unit = { event ->
-                when (event) {
-                    is UiEvent.SetFieldsFromConfig ->
-                        if (index == 0) onEvent(event)
-                        else onEvent(UiEvent.SetExtraRpc(index - 1, event.config))
-
-                    UiEvent.TriggerActivityTypeDropDownMenu ->
-                        flags.activityTypeIsExpanded = !flags.activityTypeIsExpanded
-
-                    UiEvent.TriggerStatusDropDownMenu ->
-                        flags.statusIsExpanded = !flags.statusIsExpanded
-
-                    UiEvent.TriggerPlatformDropDownMenu ->
-                        flags.platformIsExpanded = !flags.platformIsExpanded
-
-                    UiEvent.TriggerStartTimeStampsDialog ->
-                        flags.showStartTimeStampsPickerDialog = !flags.showStartTimeStampsPickerDialog
-
-                    UiEvent.TriggerStopTimeStampsDialog ->
-                        flags.showStopTimeStampsPickerDialog = !flags.showStopTimeStampsPickerDialog
-
-                    else -> onEvent(event)
-                }
-            }
-            rpcFormItems(
-                formIndex = index,
-                uiState = formState,
-                onEvent = formEvent,
-                snackBarHostState = snackBarHostState,
-                context = context,
-                scope = scope
-            )
-        }
-
-        if (allConfigs.size < MAX_CUSTOM_RPCS) {
-            item {
-                TextButton(
-                    onClick = { onEvent(UiEvent.AddExtraRpc) },
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .padding(horizontal = 16.dp)
-                ) {
-                    Text(
-                        text = stringResource(id = R.string.add_another_rpc),
-                        fontSize = 20.sp,
-                        fontWeight = FontWeight.Bold
-                    )
-                }
-            }
-        }
-        item {
-            Spacer(modifier = Modifier.size(100.dp))
-        }
-    }
-}
-
-/**
- * Campos de UM Custom RPC. [formIndex] 0 é o principal; os demais são extras.
- */
-private fun LazyListScope.rpcFormItems(
-    formIndex: Int,
-    uiState: UiState,
-    onEvent: (UiEvent) -> Unit,
-    snackBarHostState: SnackbarHostState,
-    context: Context,
-    scope: CoroutineScope,
-) {
         with(uiState.rpcConfig) {
-            item {
-                Row(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .padding(horizontal = 16.dp, vertical = 8.dp),
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.SpaceBetween
-                ) {
-                    Text(
-                        text = stringResource(R.string.custom_rpc_number, formIndex + 1),
-                        style = MaterialTheme.typography.titleLarge,
-                        fontWeight = FontWeight.Bold
-                    )
-                    if (formIndex > 0) {
-                        TextButton(onClick = { onEvent(UiEvent.RemoveExtraRpc(formIndex - 1)) }) {
-                            Text(text = stringResource(id = R.string.remove_rpc))
-                        }
-                    }
-                }
-            }
-
-            item {
-                RpcField(
-                    value = applicationId,
-                    label = R.string.application_id,
-                    isError = applicationId.isNotEmpty() && (
-                            applicationId.length !in Constants.MAX_APPLICATION_ID_LENGTH_RANGE ||
-                                    !applicationId.all { ch -> ch.isDigit() }
-                            ),
-                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number)
-                ) { newText ->
-                    if (newText.length <= Constants.MAX_APPLICATION_ID_LENGTH_RANGE.last &&
-                        newText.all { ch -> ch.isDigit() }
-                    ) {
-                        onEvent(UiEvent.SetFieldsFromConfig(uiState.rpcConfig.copy(applicationId = newText)))
-                    }
-                }
-            }
-
             item {
                 RpcField(
                     value = name, label = R.string.activity_name
@@ -831,9 +685,10 @@ private fun LazyListScope.rpcFormItems(
                         onEvent(UiEvent.SetFieldsFromConfig(uiState.rpcConfig.copy(url = it)))
                     }
                 }
-                Spacer(modifier = Modifier.size(24.dp))
+                Spacer(modifier = Modifier.size(100.dp))
             }
         }
+    }
 }
 
 @Preview

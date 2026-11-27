@@ -63,8 +63,6 @@ import com.my.kizzy.domain.model.rpc.RpcButtons
 import com.my.kizzy.preference.Prefs
 import com.my.kizzy.resources.R
 import com.my.kizzy.ui.components.BackButton
-import com.my.kizzy.ui.components.HelpIconButton
-import com.my.kizzy.ui.components.HelpTopic
 import com.my.kizzy.ui.components.RpcField
 import com.my.kizzy.ui.components.SettingItem
 import com.my.kizzy.ui.components.Subtitle
@@ -116,9 +114,7 @@ fun RpcSettings(onBackPressed: () -> Boolean) {
                 text = stringResource(id = R.string.settings),
                 style = MaterialTheme.typography.headlineLarge,
             )
-        }, navigationIcon = { BackButton { onBackPressed() } }, actions = {
-            HelpIconButton(topic = HelpTopic.CustomRpc)
-        })
+        }, navigationIcon = { BackButton { onBackPressed() } })
     }) { paddingValues ->
         LazyColumn(modifier = Modifier.padding(paddingValues)) {
             item {

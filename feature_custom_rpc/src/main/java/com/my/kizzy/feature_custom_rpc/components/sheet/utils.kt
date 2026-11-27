@@ -71,18 +71,6 @@ internal fun RpcConfig.dataToString(): String {
 }
 
 
-internal fun List<RpcConfig>.listToString(): String {
-    return json.encodeToString(this)
-}
-
-internal fun String.stringToList(): List<RpcConfig> {
-    return try {
-        json.decodeFromString<List<RpcConfig>>(this)
-    } catch (ex: Exception) {
-        emptyList()
-    }
-}
-
 internal fun String.stringToData(): RpcConfig {
     return try {
         return json.decodeFromString(this)

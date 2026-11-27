@@ -12,9 +12,7 @@
 
 package com.my.kizzy.data.rpc
 
-import com.my.kizzy.data.utils.toRpcImage
 import com.my.kizzy.domain.interfaces.Logger
-import com.my.kizzy.domain.model.rpc.RpcConfig
 import com.my.kizzy.domain.repository.KizzyRepository
 import com.my.kizzy.preference.Prefs
 import com.my.kizzy.preference.Prefs.CUSTOM_ACTIVITY_TYPE
@@ -51,7 +49,6 @@ class KizzyRPC(
     private var buttons = ArrayList<String>()
     private var buttonUrl = ArrayList<String>()
     private var url: String? = null
-    private var extraConfigs: List<RpcConfig> = emptyList()
 
     fun closeRPC() {
         discordWebSocket.close()
@@ -74,23 +71,6 @@ class KizzyRPC(
         )
         return regex.matches(token)*/
         return token.isNotBlank()
-    }
-
-    /**
-     * Application ID desta atividade. Se vazio, mantém o padrão/configuração global.
-     */
-    fun setApplicationId(id: String?): KizzyRPC {
-        if (!id.isNullOrBlank()) this.applicationIdNumber = id.trim()
-        return this
-    }
-
-    /**
-     * Atividades extras (Custom RPC 2..5) enviadas junto com a principal,
-     * na mesma conexão, cada uma com o seu próprio Application ID.
-     */
-    fun setExtraActivities(configs: List<RpcConfig>): KizzyRPC {
-        this.extraConfigs = configs
-        return this
     }
 
     /**
@@ -288,7 +268,8 @@ class KizzyRPC(
     }
 
     suspend fun build() {
-        val mainActivity =
+        presence = Presence(
+            activities = listOf(
                 Activity(
                     name = activityName,
                     state = state?.sanitize(),
@@ -311,55 +292,12 @@ class KizzyRPC(
                     applicationId = applicationIdNumber.takeIf { it.isNotEmpty() } ?: Constants.APPLICATION_ID,
                     url = url
                 )
-        presence = Presence(
-            activities = listOf(mainActivity) + extraConfigs.map { buildExtraActivity(it) },
+            ),
             afk = true,
             since = startTimestamps.takeIf { startTimestamps != null }?: System.currentTimeMillis(),
             status = status
         )
         connectToWebSocket()
-    }
-
-    private suspend fun buildExtraActivity(c: RpcConfig): Activity {
-        val extraButtons = listOfNotNull(
-            c.button1.takeIf { it.isNotEmpty() },
-            c.button2.takeIf { it.isNotEmpty() }
-        )
-        val extraButtonUrls = listOfNotNull(
-            c.button1link.takeIf { it.isNotEmpty() },
-            c.button2link.takeIf { it.isNotEmpty() }
-        )
-        val extraLargeImage = c.largeImg.toRpcImage()
-        val extraSmallImage = c.smallImg.toRpcImage()
-        val partyCurrent = c.partyCurrentSize.toIntOrNull()
-        val partyMax = c.partyMaxSize.toIntOrNull()
-        val start = c.timestampsStart.toLongOrNull()
-        val stop = c.timestampsStop.toLongOrNull()
-        val extraType = (c.type.toIntOrNull() ?: 0).let { if (it in 0..5) it else 0 }
-        return Activity(
-            name = c.name,
-            state = c.state.takeIf { it.isNotEmpty() }?.sanitize(),
-            details = c.details.takeIf { it.isNotEmpty() }?.sanitize(),
-            party = if (partyCurrent != null && partyMax != null)
-                Party(id = "kizzy", size = arrayOf(partyCurrent, partyMax))
-            else null,
-            type = extraType,
-            platform = c.platform.takeIf { it.isNotEmpty() }?.sanitize(),
-            timestamps = Timestamps(start = start, end = stop)
-                .takeIf { start != null || stop != null },
-            assets = Assets(
-                largeImage = extraLargeImage?.resolveImage(kizzyRepository),
-                smallImage = extraSmallImage?.resolveImage(kizzyRepository),
-                largeText = c.largeText.takeIf { it.isNotEmpty() }?.sanitize(),
-                smallText = c.smallText.takeIf { it.isNotEmpty() }?.sanitize()
-            ).takeIf { extraLargeImage != null || extraSmallImage != null },
-            buttons = extraButtons.takeIf { it.isNotEmpty() },
-            metadata = Metadata(buttonUrls = extraButtonUrls).takeIf { extraButtonUrls.isNotEmpty() },
-            applicationId = c.applicationId.takeIf { it.isNotBlank() }?.trim()
-                ?: applicationIdNumber.takeIf { it.isNotEmpty() }
-                ?: Constants.APPLICATION_ID,
-            url = c.url.takeIf { it.isNotEmpty() }
-        )
     }
     private suspend fun connectToWebSocket() {
         if (!isUserTokenValid())

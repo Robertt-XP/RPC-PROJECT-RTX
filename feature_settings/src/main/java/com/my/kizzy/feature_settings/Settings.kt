@@ -38,10 +38,6 @@ import androidx.compose.material3.NavigationDrawerItem
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
@@ -61,8 +57,6 @@ import coil.compose.AsyncImage
 import com.my.kizzy.domain.model.user.User
 import com.my.kizzy.resources.R
 import com.my.kizzy.ui.components.Subtitle
-import com.my.kizzy.ui.components.HelpDialog
-import com.my.kizzy.ui.components.HelpTopic
 import com.my.kizzy.ui.components.chips
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -79,10 +73,6 @@ fun SettingsDrawer(
     navigateToLogsScreen: () -> Unit,
 ) {
     val uriHandler = LocalUriHandler.current
-    var showHelp by remember { mutableStateOf(false) }
-    if (showHelp) {
-        HelpDialog(topic = HelpTopic.Full, onDismiss = { showHelp = false })
-    }
     Surface(
         modifier = Modifier
             .fillMaxHeight()
@@ -104,7 +94,7 @@ fun SettingsDrawer(
                 modifier = Modifier.padding(top = 8.dp, bottom = 10.dp)
             ) {
                 Text(
-                    text = stringResource(R.string.drawer_title),
+                    text = stringResource(R.string.app_name),
                     style = MaterialTheme.typography.titleSmall
                 )
             }
@@ -145,6 +135,9 @@ fun SettingsDrawer(
                     }
                 }
                 item {
+                    HorizontalDivider()
+                }
+                item {
                     Subtitle(
                         text = stringResource(id = R.string.drawer_subtitle_help),
                         modifier = Modifier
@@ -152,14 +145,28 @@ fun SettingsDrawer(
                 }
                 item {
                     SettingsItemCard(
-                        title = stringResource(id = R.string.help_drawer_item),
+                        title = stringResource(id = R.string.drawer_faq),
                         icon = Icons.AutoMirrored.Rounded.HelpOutline
                     ) {
-                        showHelp = true
+                        uriHandler.openUri("https://kizzy.vercel.app/#FAQ")
                     }
                 }
                 item {
-                    HorizontalDivider()
+                    SettingsItemCard(
+                        title = "Discord",
+                        icon = ImageVector.vectorResource(id = R.drawable.ic_discord)
+                    ) {
+                        //Discord Server Link
+                        uriHandler.openUri(chips.first().url)
+                    }
+                }
+                item {
+                    SettingsItemCard(
+                        title = stringResource(id = R.string.about),
+                        icon = Icons.Outlined.Info
+                    ) {
+                        navigateToAbout()
+                    }
                 }
                 item {
                     RequestQsTile(

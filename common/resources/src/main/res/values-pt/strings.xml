@@ -54,7 +54,7 @@
     <string name="design_credits">Créditos do design</string>
     <string name="enable_appsRpc">Ativar detecção de app</string>
     <string name="usage_access">Acesso aos dados de uso</string>
-    <string name="usage_access_desc">O acesso aos dados de uso é necessário para que o Custom Rpc saiba qual app está atualmente em execução.</string>
+    <string name="usage_access_desc">O acesso aos dados de uso é necessário para que o Kizzy saiba qual app está atualmente em execução.</string>
     <string name="enable_mediaRpc">Ativar RPC de mídia</string>
     <string name="permission_required">Permissão necessária</string>
     <string name="enable_customRpc">Ativar RPC custom.</string>

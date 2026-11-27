@@ -19,15 +19,10 @@ data class Chips(
     val url: String
 )
 
-/**
- * Link do servidor do Discord mostrado na tela inicial.
- * Se ficar vazio, o botão não aparece.
- */
-const val DISCORD_SERVER_URL = "https://discord.gg/pj9ugJY837"
-
-val chips = listOf(
-    Chips("Discord", DISCORD_SERVER_URL)
-).filter { it.url.isNotBlank() }
+val chips =  listOf(
+    Chips("Discord", "https://discord.gg/vUPc7zzpV5"),
+    Chips("Youtube", "https://youtube.com/channel/UCh-zsCv66gwHCIbMKLMJmaw")
+)
 @Composable
 fun ChipSection() {
     val uriHandler = LocalUriHandler.current

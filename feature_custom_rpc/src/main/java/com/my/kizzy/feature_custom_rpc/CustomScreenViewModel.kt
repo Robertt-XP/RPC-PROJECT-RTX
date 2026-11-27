@@ -18,7 +18,6 @@ import androidx.lifecycle.viewModelScope
 import com.my.kizzy.domain.model.rpc.RpcConfig
 import com.my.kizzy.domain.use_case.upload_galleryImage.UploadGalleryImageUseCase
 import com.my.kizzy.feature_custom_rpc.components.sheet.stringToData
-import com.my.kizzy.feature_custom_rpc.components.sheet.stringToList
 import com.my.kizzy.preference.Prefs
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.Dispatchers
@@ -43,10 +42,7 @@ class CustomScreenViewModel @Inject constructor(
     init {
         if (Prefs[Prefs.APPLY_FIELDS_FROM_LAST_RUN_RPC, false]) {
             _uiState.value = _uiState.value.copy(
-                rpcConfig = Prefs[Prefs.LAST_RUN_CUSTOM_RPC, ""].stringToData(),
-                extraRpcConfigs = Prefs[Prefs.LAST_RUN_CUSTOM_RPC_EXTRAS, ""]
-                    .stringToList()
-                    .take(MAX_CUSTOM_RPCS - 1)
+                rpcConfig = Prefs[Prefs.LAST_RUN_CUSTOM_RPC, ""].stringToData()
             )
         }
         viewModelScope.launch {
@@ -107,29 +103,6 @@ class CustomScreenViewModel @Inject constructor(
                     _uiState.value.copy(showStopTimeStampsPickerDialog = !_uiState.value.showStopTimeStampsPickerDialog)
             }
 
-            UiEvent.AddExtraRpc -> {
-                val current = _uiState.value.extraRpcConfigs
-                if (current.size < MAX_CUSTOM_RPCS - 1) {
-                    _uiState.value = _uiState.value.copy(extraRpcConfigs = current + RpcConfig())
-                }
-            }
-
-            is UiEvent.SetExtraRpc -> {
-                val list = _uiState.value.extraRpcConfigs.toMutableList()
-                if (event.index in list.indices) {
-                    list[event.index] = event.config
-                    _uiState.value = _uiState.value.copy(extraRpcConfigs = list)
-                }
-            }
-
-            is UiEvent.RemoveExtraRpc -> {
-                val list = _uiState.value.extraRpcConfigs.toMutableList()
-                if (event.index in list.indices) {
-                    list.removeAt(event.index)
-                    _uiState.value = _uiState.value.copy(extraRpcConfigs = list)
-                }
-            }
-
             is UiEvent.UploadImage -> {
                 uploadImage(event.file) {
                     event.callback(it)
@@ -182,7 +155,6 @@ class CustomScreenViewModel @Inject constructor(
             UiEvent.SheetEvent.ClearAllFields -> {
                 _uiState.value = _uiState.value.copy(
                     rpcConfig = RpcConfig(),
-                    extraRpcConfigs = emptyList(),
                     showBottomSheet = false
                 )
             }

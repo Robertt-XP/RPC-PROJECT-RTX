@@ -35,7 +35,6 @@ import javax.inject.Inject
 @AndroidEntryPoint
 class CustomRpcService : Service() {
     private var rpcData: RpcConfig? = null
-    private var extraData: List<RpcConfig> = emptyList()
     private var wakeLock: WakeLock? = null
 
     @Inject
@@ -59,13 +58,6 @@ class CustomRpcService : Service() {
             string?.let {
                 rpcData = Json.decodeFromString(it)
             }
-            extraData = intent?.getStringExtra("RPC_EXTRAS")?.let {
-                try {
-                    Json.decodeFromString<List<RpcConfig>>(it)
-                } catch (e: Exception) {
-                    emptyList()
-                }
-            } ?: emptyList()
 
             val stopIntent = Intent(this, CustomRpcService::class.java)
             stopIntent.action = Constants.ACTION_STOP_SERVICE
@@ -118,12 +110,6 @@ class CustomRpcService : Service() {
                         setLargeImage(it.largeImg.toRpcImage(), it.largeText)
                         setSmallImage(it.smallImg.toRpcImage(), it.smallText)
                         setStreamUrl(it.url.ifEmpty { null })
-                        setApplicationId(it.applicationId)
-                        setExtraActivities(
-                            extraData
-                                .filter { extra -> extra.name.isNotBlank() }
-                                .take(4)
-                        )
                         build()
                     }
                 }

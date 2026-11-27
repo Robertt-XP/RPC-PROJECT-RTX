@@ -63,8 +63,6 @@ import com.my.kizzy.preference.getLanguageDesc
 import com.my.kizzy.preference.languages
 import com.my.kizzy.resources.R
 import com.my.kizzy.ui.components.Subtitle
-import com.my.kizzy.ui.components.HelpIconButton
-import com.my.kizzy.ui.components.HelpTopic
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalPermissionsApi::class)
 @Composable
@@ -97,12 +95,10 @@ fun StartUp(
     Scaffold(topBar = {
         TopAppBar(title = {
             Text(
-                text = stringResource(id = R.string.drawer_title),
+                text = stringResource(id = R.string.app_name),
                 style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.W600),
                 color = MaterialTheme.colorScheme.primary
             )
-        }, actions = {
-            HelpIconButton(topic = HelpTopic.Setup)
         })
     }) { paddingValues ->
         Box(

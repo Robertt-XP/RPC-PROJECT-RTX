@@ -24,9 +24,6 @@ sealed interface UiEvent {
     object TriggerStartTimeStampsDialog: UiEvent
     object TriggerStopTimeStampsDialog: UiEvent
     class UploadImage(val file: File,val callback: (result: String) -> Unit): UiEvent
-    object AddExtraRpc: UiEvent
-    class SetExtraRpc(val index: Int, val config: RpcConfig): UiEvent
-    class RemoveExtraRpc(val index: Int): UiEvent
 
     sealed interface SheetEvent: UiEvent {
         object TriggerLoadDialog: SheetEvent
